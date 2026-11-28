@@ -30,4 +30,19 @@ if (fs.existsSync(publicBrandDir)) {
   console.log('✓ brand assets mirrored to /brand and /public/brand');
 }
 
+// 3. Ensure root samples directory mirrors public/samples
+const samplesDir = path.join(__dirname, 'samples');
+const publicSamplesDir = path.join(__dirname, 'public', 'samples');
+
+if (fs.existsSync(publicSamplesDir)) {
+  if (!fs.existsSync(samplesDir)) {
+    fs.mkdirSync(samplesDir, { recursive: true });
+  }
+  const files = fs.readdirSync(publicSamplesDir);
+  for (const f of files) {
+    fs.copyFileSync(path.join(publicSamplesDir, f), path.join(samplesDir, f));
+  }
+  console.log('✓ samples assets mirrored to /samples and /public/samples');
+}
+
 console.log('✅ Static build complete! Ready for Vercel, Netlify, and local server.');

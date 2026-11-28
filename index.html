@@ -1,28 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="am">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Digital Metrya — Turn Special Moments Into Stunning Invitation Websites</title>
-  <meta name="description" content="Beautiful, modern, and interactive invitation websites for weddings, graduations, birthdays, and every celebration. All in one link your guests will love." />
+  <title>ዲጂታል ሜትርያ | Digital Metrya — የሰርግ፣ የምርቃት፣ የልደት እና የልዩ ድግስ ዲጂታል መጥሪያዎች</title>
+  <meta name="description" content="ለሰርግዎ፣ ለምርቃትዎ፣ ለልደትዎ ወይም ለማንኛውም ልዩ ድግስዎ እንግዶችዎን በዘመናዊ እና በተዋበ ዲጂታል መንገድ ይጥሩ! Modern and elegant digital invitation cards and websites in Ethiopia." />
   
   <!-- Open Graph -->
-  <meta property="og:title" content="Digital Metrya — Turn Special Moments Into Stunning Invitation Websites" />
-  <meta property="og:description" content="Interactive digital event invitations for weddings, graduations, and birthdays in Ethiopia and beyond. One link, one QR code." />
+  <meta property="og:title" content="ዲጂታል ሜትርያ | Digital Metrya — የክብረ በዓል ዲጂታል መጥሪያዎች" />
+  <meta property="og:description" content="ለሰርግዎ፣ ለምርቃትዎ፣ ለልደትዎ ወይም ለማንኛውም ልዩ ድግስዎ እንግዶችዎን በዘመናዊ እና በተዋበ ዲጂታል መንገድ ይጥሩ! 📞 09 69 21 26 17" />
   <meta property="og:image" content="/public/brand/logo.png" />
   <meta property="og:url" content="https://digitalmetrya.com" />
-  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/public/brand/app-icon.png" type="image/png" />
 
-  <!-- Fonts: Poppins (Headings), Inter (UI & Body), Noto Sans Ethiopic (Amharic) -->
+  <!-- Fonts: Poppins, Inter, Noto Sans Ethiopic -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
 
   <style>
-    /* ============================================================
-       DIGITAL METRYA BRAND SYSTEM (docs/01-brand-system.md)
-    ============================================================ */
     :root {
       --purple-600: #6D28D9;
       --purple-500: #7C3AED;
@@ -34,27 +30,26 @@
       --white: #FFFFFF;
       --gold: #C9A84C;
       --gold-light: #F0DFA0;
-      --ivory: #FDFBF7;
       --gray-50: #F9FAFB;
       --gray-100: #F3F4F6;
       --gray-200: #E5E7EB;
       --gray-600: #4B5563;
       --gray-700: #374151;
       
-      --font-head: 'Poppins', -apple-system, sans-serif;
-      --font-body: 'Inter', -apple-system, sans-serif;
-      --font-script: 'Playfair Display', serif;
+      --font-head: 'Poppins', 'Noto Sans Ethiopic', -apple-system, sans-serif;
+      --font-body: 'Inter', 'Noto Sans Ethiopic', -apple-system, sans-serif;
       --font-am: 'Noto Sans Ethiopic', sans-serif;
+      --font-script: 'Playfair Display', serif;
 
-      --radius-sm: 10px;
-      --radius-md: 16px;
-      --radius-lg: 24px;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
       --radius-full: 999px;
 
-      --shadow-sm: 0 2px 8px rgba(36, 16, 79, 0.04);
-      --shadow-card: 0 10px 30px rgba(36, 16, 79, 0.07);
-      --shadow-elevated: 0 20px 50px rgba(36, 16, 79, 0.12);
-      --shadow-purple: 0 12px 30px rgba(109, 40, 217, 0.25);
+      --shadow-sm: 0 2px 8px rgba(36, 16, 79, 0.05);
+      --shadow-card: 0 10px 30px rgba(36, 16, 79, 0.08);
+      --shadow-elevated: 0 20px 50px rgba(36, 16, 79, 0.15);
+      --shadow-purple: 0 12px 28px rgba(109, 40, 217, 0.28);
     }
 
     *, *::before, *::after {
@@ -88,107 +83,99 @@
       font-family: inherit;
     }
 
-    /* Container */
     .container {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 0 32px;
+      padding: 0 24px;
     }
 
     @media (min-width: 1024px) {
       .container {
-        padding: 0 60px;
+        padding: 0 48px;
       }
     }
 
-    /* Typography */
     h1, h2, h3, h4 {
       font-family: var(--font-head);
       color: var(--navy-900);
-      line-height: 1.2;
+      line-height: 1.25;
     }
 
     .badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 14px;
+      padding: 6px 16px;
       border-radius: var(--radius-full);
       background: var(--lavender-100);
       color: var(--purple-600);
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      letter-spacing: 0.04em;
     }
 
     .badge-dot {
-      width: 6px;
-      height: 6px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
       background: var(--purple-600);
     }
 
-    /* Header & Navigation */
+    /* Top Announcement Bar */
+    .top-bar {
+      background: var(--navy-900);
+      color: var(--white);
+      font-size: 13px;
+      padding: 8px 16px;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .top-bar a {
+      color: var(--gold-light);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Header */
     header {
-      position: fixed;
+      position: sticky;
       top: 0;
       left: 0;
       right: 0;
       z-index: 1000;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid rgba(109, 40, 217, 0.08);
       transition: all 0.3s ease;
     }
 
     .header-inner {
-      height: 76px;
+      height: 78px;
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
 
-    .brand-logo {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .brand-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--purple-600), var(--purple-500));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 12px rgba(109, 40, 217, 0.25);
-    }
-
-    .brand-text h1 {
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--navy-900);
-      line-height: 1;
-    }
-
-    .brand-text p {
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--purple-600);
-      letter-spacing: 0.06em;
-      margin-top: 3px;
+    .brand-logo img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
     }
 
     .nav-menu {
       display: none;
       align-items: center;
-      gap: 32px;
+      gap: 24px;
     }
 
-    @media (min-width: 860px) {
+    @media (min-width: 900px) {
       .nav-menu {
         display: flex;
       }
@@ -196,7 +183,7 @@
 
     .nav-link {
       font-size: 14px;
-      font-weight: 500;
+      font-weight: 600;
       color: var(--navy-900);
       transition: color 0.2s ease;
     }
@@ -205,26 +192,38 @@
       color: var(--purple-600);
     }
 
+    .phone-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--lavender-50);
+      border: 1px solid var(--purple-400);
+      color: var(--purple-600);
+      padding: 8px 14px;
+      border-radius: var(--radius-full);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
     .btn-nav-primary {
       background: var(--purple-600);
       color: var(--white);
-      padding: 10px 24px;
+      padding: 10px 22px;
       border-radius: var(--radius-full);
       font-size: 14px;
-      font-weight: 600;
-      transition: all 0.25s ease;
+      font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 8px;
+      box-shadow: 0 4px 14px rgba(109, 40, 217, 0.3);
+      transition: all 0.25s ease;
     }
 
     .btn-nav-primary:hover {
       background: var(--navy-900);
-      transform: translateY(-1px);
-      box-shadow: var(--shadow-purple);
+      transform: translateY(-2px);
     }
 
-    /* Mobile Hamburger */
     .menu-toggle {
       display: flex;
       flex-direction: column;
@@ -233,7 +232,7 @@
       padding: 6px;
     }
 
-    @media (min-width: 860px) {
+    @media (min-width: 900px) {
       .menu-toggle {
         display: none;
       }
@@ -241,73 +240,52 @@
 
     .menu-toggle span {
       width: 24px;
-      height: 2px;
+      height: 2.5px;
       background: var(--navy-900);
       border-radius: 2px;
-      transition: all 0.3s ease;
     }
 
     .mobile-drawer {
       display: none;
       position: fixed;
-      top: 76px;
+      top: 114px;
       left: 0;
       right: 0;
       background: var(--white);
-      border-bottom: 1px solid var(--gray-200);
-      padding: 24px 32px 32px;
+      border-bottom: 2px solid var(--purple-600);
+      padding: 24px 32px;
       box-shadow: var(--shadow-elevated);
       flex-direction: column;
       gap: 16px;
+      z-index: 999;
     }
 
     .mobile-drawer.open {
       display: flex;
     }
 
-    .mobile-drawer a {
-      font-size: 16px;
-      font-weight: 600;
-      padding: 10px 0;
-      border-bottom: 1px solid var(--gray-100);
-    }
-
     /* ============================================================
-       HERO SECTION — Inspired by yeneserg.com + Digital Metrya
+       HERO SECTION — 3 Overlapping Mobiles
     ============================================================ */
     .hero-section {
-      padding-top: 130px;
-      padding-bottom: 80px;
-      background: linear-gradient(180deg, #FFFFFF 0%, var(--lavender-50) 100%);
+      padding: 50px 0 80px;
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--lavender-50) 60%, #FFFFFF 100%);
       position: relative;
       overflow: hidden;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    @media (min-width: 960px) {
-      .hero-grid {
-        grid-template-columns: 1.15fr 0.85fr;
-        gap: 60px;
-      }
-    }
-
-    .hero-content {
-      max-width: 600px;
+    .hero-text-center {
+      text-align: center;
+      max-width: 860px;
+      margin: 0 auto 40px;
     }
 
     .hero-h1 {
-      font-size: clamp(38px, 4.8vw, 56px);
+      font-size: clamp(28px, 4vw, 46px);
       font-weight: 800;
-      letter-spacing: -0.03em;
       color: var(--navy-900);
       margin: 18px 0 16px;
-      line-height: 1.12;
+      line-height: 1.3;
     }
 
     .hero-h1 span {
@@ -315,999 +293,848 @@
     }
 
     .hero-subtitle {
-      font-size: clamp(16px, 1.8vw, 18px);
+      font-size: clamp(15px, 1.8vw, 18px);
       color: var(--gray-600);
       line-height: 1.7;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
 
     .hero-ctas {
       display: flex;
+      justify-content: center;
       flex-wrap: wrap;
       gap: 14px;
-      margin-bottom: 40px;
+      margin-bottom: 44px;
     }
 
-    .btn-main {
+    .btn-hero-primary {
       background: var(--purple-600);
       color: var(--white);
-      padding: 15px 32px;
+      padding: 14px 30px;
       border-radius: var(--radius-full);
-      font-family: var(--font-head);
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 700;
-      transition: all 0.25s ease;
       display: inline-flex;
       align-items: center;
       gap: 10px;
       box-shadow: var(--shadow-purple);
+      transition: all 0.25s ease;
     }
 
-    .btn-main:hover {
+    .btn-hero-primary:hover {
       background: var(--navy-900);
       transform: translateY(-2px);
-      box-shadow: 0 16px 36px rgba(36, 16, 79, 0.2);
     }
 
-    .btn-outline {
-      border: 2px solid rgba(109, 40, 217, 0.2);
-      color: var(--navy-900);
-      padding: 13px 28px;
+    .btn-hero-outline {
+      border: 2px solid var(--purple-600);
+      color: var(--purple-600);
+      padding: 12px 26px;
       border-radius: var(--radius-full);
-      font-family: var(--font-head);
       font-size: 15px;
-      font-weight: 600;
-      transition: all 0.25s ease;
+      font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 8px;
       background: var(--white);
+      transition: all 0.25s ease;
     }
 
-    .btn-outline:hover {
-      border-color: var(--purple-600);
-      color: var(--purple-600);
+    .btn-hero-outline:hover {
+      background: var(--lavender-100);
       transform: translateY(-2px);
-      box-shadow: var(--shadow-sm);
     }
 
-    /* 3 Feature Pills below CTA */
-    .hero-pills {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 14px;
-      border-top: 1px solid rgba(109, 40, 217, 0.1);
-      padding-top: 28px;
+    /* 3 Overlapping Mobiles Stage */
+    .mobiles-stage-wrapper {
+      position: relative;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 10px 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
     }
 
-    .pill-item {
+    .mobiles-stage {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      position: relative;
+      width: 100%;
+      min-height: 520px;
+    }
+
+    /* Phone Device Mockup Base */
+    .mockup-phone {
+      border-radius: 40px;
+      background: #111827;
+      padding: 12px 10px;
+      box-shadow: 0 30px 70px rgba(36, 16, 79, 0.22);
+      border: 3px solid #374151;
+      position: absolute;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mockup-phone:hover {
+      z-index: 10 !important;
+      transform: translateY(-12px) scale(1.03) !important;
+    }
+
+    .phone-screen-content {
+      border-radius: 30px;
+      overflow: hidden;
+      height: 440px;
+      width: 220px;
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      background: var(--white);
+      position: relative;
+      text-align: center;
     }
 
-    .pill-title {
+    .phone-notch {
+      width: 70px;
+      height: 18px;
+      background: #111827;
+      border-radius: 0 0 12px 12px;
+      margin: 0 auto 6px;
+    }
+
+    /* 1. Left Phone: Music & Photo Album Launch */
+    .phone-left {
+      left: 12%;
+      bottom: 20px;
+      transform: rotate(-8deg);
+      z-index: 2;
+    }
+
+    .phone-left .phone-screen-content {
+      background: linear-gradient(180deg, #18092B 0%, #2E1065 100%);
+      color: var(--white);
+      padding: 16px 12px;
+    }
+
+    /* 2. Center Phone: Wedding (Tamirat & Deborah) - Hero Centerpiece */
+    .phone-center {
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      z-index: 4;
+      border-color: var(--gold);
+      box-shadow: 0 35px 90px rgba(109, 40, 217, 0.32);
+    }
+
+    .phone-center .phone-screen-content {
+      width: 240px;
+      height: 480px;
+      background: linear-gradient(180deg, #FDF8F0 0%, #EDE9FE 100%);
+      padding: 18px 14px;
+    }
+
+    /* 3. Right Phone: Graduation (Class of 2027) */
+    .phone-right {
+      right: 12%;
+      bottom: 20px;
+      transform: rotate(8deg);
+      z-index: 2;
+    }
+
+    .phone-right .phone-screen-content {
+      background: linear-gradient(180deg, #0F172A 0%, #1E3A8A 100%);
+      color: var(--white);
+      padding: 16px 12px;
+    }
+
+    /* Mobile Floating Badges */
+    .stage-badge {
+      position: absolute;
+      background: var(--white);
+      padding: 10px 16px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(109, 40, 217, 0.12);
       font-size: 13px;
       font-weight: 700;
       color: var(--navy-900);
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 10px;
+      z-index: 5;
     }
 
-    .pill-desc {
-      font-size: 12px;
-      color: var(--gray-600);
+    .badge-left-floating {
+      top: 30px;
+      left: 2%;
     }
 
-    /* Hero Visual Showcase */
-    .hero-visual {
-      position: relative;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+    .badge-right-floating {
+      bottom: 40px;
+      right: 2%;
     }
 
-    /* Background glow */
-    .hero-visual::before {
-      content: '';
-      position: absolute;
-      width: 380px;
-      height: 380px;
-      border-radius: 50%;
-      background: radial-gradient(circle, var(--lavender-100) 0%, rgba(237, 233, 254, 0) 70%);
-      z-index: 0;
-    }
-
-    /* Interactive Phone Frame */
-    .phone-mockup {
-      width: 270px;
-      border-radius: 44px;
-      background: var(--navy-900);
-      padding: 14px 12px;
-      box-shadow: 0 35px 80px rgba(36, 16, 79, 0.28), 0 0 0 1px rgba(255, 255, 255, 0.1) inset;
-      position: relative;
-      z-index: 2;
-      transition: transform 0.3s ease;
-      animation: floatHero 6s ease-in-out infinite;
-    }
-
-    @keyframes floatHero {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-10px); }
-    }
-
-    .phone-top-bar {
-      width: 80px;
-      height: 20px;
-      background: var(--navy-900);
-      border-radius: 0 0 14px 14px;
-      margin: 0 auto 10px;
-      position: relative;
-    }
-
-    .phone-screen {
-      border-radius: 32px;
-      background: linear-gradient(180deg, #FDF8F0 0%, #FAF5FF 100%);
-      padding: 24px 18px 20px;
-      text-align: center;
-      min-height: 440px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      overflow: hidden;
-      border: 1px solid rgba(201, 168, 76, 0.25);
-    }
-
-    .screen-eyebrow {
-      font-size: 9px;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    .screen-names {
-      font-family: var(--font-script);
-      font-size: 26px;
-      color: var(--navy-900);
-      line-height: 1.15;
-      margin: 8px 0;
-    }
-
-    .screen-names em {
-      display: block;
-      font-size: 16px;
-      color: var(--purple-400);
-      font-style: italic;
-      margin: 2px 0;
-    }
-
-    .screen-divider {
-      width: 36px;
-      height: 1px;
-      background: var(--gold);
-      margin: 8px auto;
-    }
-
-    .screen-date {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--navy-900);
-      letter-spacing: 0.1em;
-    }
-
-    .screen-venue {
-      font-size: 10px;
-      color: var(--gray-600);
-      margin-top: 2px;
-    }
-
-    /* Live Countdown Box */
-    .screen-timer {
-      background: var(--navy-900);
-      border-radius: var(--radius-sm);
-      padding: 8px;
-      margin: 14px 0 10px;
-      display: flex;
-      justify-content: space-around;
-      color: var(--white);
-    }
-
-    .screen-timer-col {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .timer-num {
-      font-family: var(--font-head);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--gold-light);
-    }
-
-    .timer-lbl {
-      font-size: 7px;
-      text-transform: uppercase;
-      opacity: 0.6;
-    }
-
-    .screen-btn {
-      background: var(--purple-600);
-      color: var(--white);
-      padding: 10px 20px;
-      border-radius: var(--radius-full);
-      font-size: 11px;
-      font-weight: 700;
-      display: block;
-      transition: background 0.2s;
-    }
-
-    .screen-btn:hover {
-      background: var(--navy-900);
-    }
-
-    /* Floating Badges on Phone */
-    .float-card {
-      position: absolute;
-      background: var(--white);
-      padding: 12px 18px;
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-card);
-      border: 1px solid rgba(109, 40, 217, 0.08);
-      z-index: 3;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .float-rsvp {
-      top: 40px;
-      left: -40px;
-      animation: floatSlow 5s ease-in-out infinite;
-    }
-
-    .float-qr {
-      bottom: 30px;
-      right: -30px;
-      animation: floatSlow 7s ease-in-out infinite reverse;
-    }
-
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
-    }
-
-    .float-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: var(--lavender-100);
-      color: var(--purple-600);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 16px;
-    }
-
-    .float-num {
-      font-family: var(--font-head);
-      font-size: 16px;
-      font-weight: 800;
-      color: var(--navy-900);
-      line-height: 1;
-    }
-
-    .float-txt {
-      font-size: 11px;
-      color: var(--gray-600);
-    }
-
-    /* ============================================================
-       SECTION 2: ABOUT / WELCOME SECTION (#welcome)
-    ============================================================ */
-    .welcome-section {
-      padding: 100px 0;
-      background: var(--white);
-    }
-
-    .welcome-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 50px;
-      align-items: center;
-    }
-
-    @media (min-width: 960px) {
-      .welcome-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 80px;
+    @media (max-width: 820px) {
+      .mobiles-stage {
+        min-height: 480px;
+      }
+      .phone-left {
+        left: 2%;
+        transform: rotate(-6deg) scale(0.9);
+      }
+      .phone-right {
+        right: 2%;
+        transform: rotate(6deg) scale(0.9);
+      }
+      .stage-badge {
+        display: none;
       }
     }
 
+    @media (max-width: 600px) {
+      .mobiles-stage-wrapper {
+        padding: 10px 0 20px;
+        overflow: hidden;
+      }
+      .mobiles-stage {
+        min-height: 390px;
+        transform: scale(0.72);
+        transform-origin: center bottom;
+      }
+      .phone-left {
+        left: 0;
+        bottom: 10px;
+        transform: rotate(-7deg);
+        display: block;
+      }
+      .phone-right {
+        right: 0;
+        bottom: 10px;
+        transform: rotate(7deg);
+        display: block;
+      }
+      .phone-center {
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        display: block;
+      }
+      .stage-badge {
+        display: none;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .mobiles-stage {
+        min-height: 330px;
+        transform: scale(0.60);
+      }
+    }
+
+    /* ============================================================
+       ABOUT SECTION — What is Digital Metrya & Occasions
+    ============================================================ */
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-alt {
+      background: var(--gray-50);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 50px;
+    }
+
     .section-title {
-      font-size: clamp(30px, 3.8vw, 44px);
+      font-size: clamp(26px, 3.5vw, 38px);
       font-weight: 800;
-      margin: 16px 0 20px;
-      letter-spacing: -0.02em;
+      margin: 14px 0 12px;
     }
 
     .section-desc {
       font-size: 16px;
       color: var(--gray-600);
-      line-height: 1.8;
-      margin-bottom: 32px;
+      line-height: 1.7;
     }
 
-    .welcome-features {
+    .about-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-bottom: 36px;
-    }
-
-    .wf-item {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .wf-title {
-      font-family: var(--font-head);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--navy-900);
-      display: flex;
+      grid-template-columns: 1fr;
+      gap: 48px;
       align-items: center;
-      gap: 8px;
     }
 
-    .wf-title svg {
-      color: var(--purple-600);
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: 1fr 1fr;
+      }
     }
 
-    .wf-desc {
-      font-size: 13px;
-      color: var(--gray-600);
-    }
-
-    /* Invitation Preview Card (Right Column) */
-    .invitation-preview-card {
-      background: linear-gradient(145deg, var(--ivory) 0%, var(--lavender-50) 100%);
+    .about-card-banner {
       border-radius: var(--radius-lg);
-      padding: 44px 36px;
+      overflow: hidden;
       box-shadow: var(--shadow-card);
-      border: 1px solid rgba(201, 168, 76, 0.25);
-      position: relative;
+      border: 2px solid var(--purple-400);
     }
 
-    .inv-card-header {
-      text-align: center;
-      margin-bottom: 28px;
+    .about-card-banner img {
+      width: 100%;
+      height: auto;
+      display: block;
     }
 
-    .inv-card-eyebrow {
-      font-size: 11px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    .inv-card-couple {
-      font-family: var(--font-script);
-      font-size: 38px;
-      color: var(--navy-900);
-      margin: 8px 0;
-    }
-
-    .inv-card-sub {
-      font-size: 13px;
-      color: var(--gray-600);
-    }
-
-    .inv-card-menu {
-      list-style: none;
+    .occasions-pills-list {
       display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 28px;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0 28px;
     }
 
-    .inv-card-menu li {
-      background: var(--white);
-      padding: 12px 20px;
-      border-radius: var(--radius-md);
+    .occasion-pill {
+      background: var(--lavender-100);
+      color: var(--navy-900);
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
       font-size: 14px;
-      font-weight: 600;
-      color: var(--navy-900);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border: 1px solid rgba(109, 40, 217, 0.06);
-      transition: all 0.2s ease;
-    }
-
-    .inv-card-menu li:hover {
-      border-color: var(--purple-400);
-      transform: translateX(4px);
-    }
-
-    .inv-card-menu span {
-      color: var(--purple-600);
       font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
 
     /* ============================================================
-       SECTION 3: TEMPLATES & CLIENT WORK PREVIEW (#templates)
+       WHAT WE DO SECTION (አገልግሎቶቻችን)
     ============================================================ */
-    .templates-section {
-      padding: 100px 0;
-      background: var(--gray-50);
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
     }
 
-    .section-header-center {
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto 52px;
-    }
-
-    .template-filter {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 40px;
-    }
-
-    .filter-btn {
-      padding: 9px 20px;
-      border-radius: var(--radius-full);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--gray-700);
+    .service-box {
       background: var(--white);
-      border: 1px solid var(--gray-200);
-      transition: all 0.2s ease;
+      border: 1px solid rgba(109, 40, 217, 0.1);
+      border-radius: var(--radius-lg);
+      padding: 32px 26px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s ease;
     }
 
-    .filter-btn.active, .filter-btn:hover {
-      background: var(--purple-600);
-      color: var(--white);
+    .service-box:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-elevated);
       border-color: var(--purple-600);
     }
 
-    .templates-grid {
+    .service-box-icon {
+      font-size: 32px;
+      margin-bottom: 16px;
+      display: inline-block;
+    }
+
+    .service-box h3 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .service-box p {
+      font-size: 14px;
+      color: var(--gray-600);
+      line-height: 1.65;
+    }
+
+    /* ============================================================
+       PAPER VS DIGITAL COMPARISON (የወረቀት ጥሪ ጉዳቶች vs የዲጂታል መጥሪያ)
+    ============================================================ */
+    .comparison-wrapper {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: 1fr;
+      gap: 24px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 800px) {
+      .comparison-wrapper {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .comp-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--gray-200);
+    }
+
+    .comp-card-paper {
+      background: #FFF;
+      border-top: 4px solid #EF4444;
+    }
+
+    .comp-card-digital {
+      background: #FFF;
+      border-top: 4px solid var(--purple-600);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .comp-head {
+      padding: 24px 28px;
+      font-family: var(--font-head);
+      font-size: 18px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .comp-card-paper .comp-head {
+      background: #FEF2F2;
+      color: #991B1B;
+    }
+
+    .comp-card-digital .comp-head {
+      background: var(--lavender-100);
+      color: var(--purple-600);
+    }
+
+    .comp-list {
+      list-style: none;
+      padding: 16px 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .comp-list li {
+      font-size: 14px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      line-height: 1.5;
+    }
+
+    .comp-icon-bad {
+      color: #EF4444;
+      font-size: 18px;
+      flex-shrink: 0;
+      font-weight: bold;
+    }
+
+    .comp-icon-good {
+      color: #10B981;
+      font-size: 18px;
+      flex-shrink: 0;
+      font-weight: bold;
+    }
+
+    /* ============================================================
+       PREVIOUS WORK SAMPLES
+    ============================================================ */
+    .samples-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 32px;
     }
 
-    /* Template Card */
-    .template-card {
+    .sample-card {
       background: var(--white);
       border-radius: var(--radius-lg);
       overflow: hidden;
       box-shadow: var(--shadow-card);
-      border: 1px solid rgba(109, 40, 217, 0.08);
+      border: 1px solid rgba(109, 40, 217, 0.1);
       transition: all 0.3s ease;
       display: flex;
       flex-direction: column;
     }
 
-    .template-card:hover {
+    .sample-card:hover {
       transform: translateY(-8px);
       box-shadow: var(--shadow-elevated);
     }
 
-    .template-card.featured-work {
-      border: 2px solid var(--gold);
+    .sample-image-box {
+      height: 260px;
       position: relative;
-    }
-
-    .featured-badge {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      background: var(--navy-900);
-      color: var(--gold);
-      font-size: 11px;
-      font-weight: 700;
-      padding: 6px 14px;
-      border-radius: var(--radius-full);
-      z-index: 5;
-      letter-spacing: 0.06em;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-    }
-
-    .card-preview {
-      height: 290px;
+      overflow: hidden;
+      background: var(--lavender-50);
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 24px;
-      position: relative;
-      overflow: hidden;
     }
 
-    .preview-wedding {
-      background: linear-gradient(135deg, #FDF8F0 0%, #EDE9FE 100%);
+    .sample-image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
     }
 
-    .preview-grad {
-      background: linear-gradient(135deg, #F0F4FF 0%, #E0E7FF 100%);
+    .sample-card:hover .sample-image-box img {
+      transform: scale(1.05);
     }
 
-    .preview-birthday {
-      background: linear-gradient(135deg, #FFF8F0 0%, #FDE7D3 100%);
-    }
-
-    /* Mini Card Visual inside Preview */
-    .mini-phone {
-      width: 170px;
-      border-radius: 24px;
+    .sample-badge-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
       background: var(--navy-900);
-      padding: 8px;
-      box-shadow: 0 15px 35px rgba(36, 16, 79, 0.2);
-      text-align: center;
-      transition: transform 0.3s ease;
+      color: var(--gold-light);
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+      font-size: 12px;
+      font-weight: 700;
     }
 
-    .template-card:hover .mini-phone {
-      transform: scale(1.04);
-    }
-
-    .mini-screen {
-      border-radius: 18px;
-      background: var(--white);
-      padding: 16px 12px;
-      min-height: 220px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .card-body {
-      padding: 24px 28px;
+    .sample-body {
+      padding: 24px;
       display: flex;
       flex-direction: column;
       flex-grow: 1;
     }
 
-    .card-category {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--purple-600);
-      margin-bottom: 6px;
-    }
-
-    .card-title {
+    .sample-body h3 {
       font-size: 20px;
-      font-weight: 700;
-      color: var(--navy-900);
+      font-weight: 800;
       margin-bottom: 6px;
     }
 
-    .card-meta {
+    .sample-body p {
       font-size: 13px;
       color: var(--gray-600);
-      margin-bottom: 20px;
-      line-height: 1.5;
-    }
-
-    .card-actions {
-      display: flex;
-      gap: 10px;
-      margin-top: auto;
-    }
-
-    .btn-preview-link {
-      flex: 1;
-      text-align: center;
-      background: var(--purple-600);
-      color: var(--white);
-      padding: 11px;
-      border-radius: var(--radius-full);
-      font-size: 13px;
-      font-weight: 600;
-      transition: all 0.2s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .btn-preview-link:hover {
-      background: var(--navy-900);
-    }
-
-    .btn-preview-secondary {
-      background: var(--lavender-100);
-      color: var(--purple-600);
-      padding: 11px 18px;
-      border-radius: var(--radius-full);
-      font-size: 13px;
-      font-weight: 600;
-      transition: all 0.2s ease;
-    }
-
-    .btn-preview-secondary:hover {
-      background: rgba(109, 40, 217, 0.15);
-    }
-
-    /* ============================================================
-       SECTION 4: SERVICES & FEATURES (#services)
-    ============================================================ */
-    .services-section {
-      padding: 100px 0;
-      background: var(--white);
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 28px;
-      margin-bottom: 60px;
-    }
-
-    .service-card {
-      background: var(--white);
-      border: 1px solid rgba(109, 40, 217, 0.08);
-      border-radius: var(--radius-lg);
-      padding: 36px 30px;
-      box-shadow: var(--shadow-sm);
-      transition: all 0.25s ease;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .service-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-card);
-      border-color: var(--purple-400);
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
-      background: var(--lavender-100);
-      color: var(--purple-600);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 24px;
-    }
-
-    .service-title {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--navy-900);
-    }
-
-    .service-desc {
-      font-size: 14px;
-      color: var(--gray-600);
-      line-height: 1.65;
-    }
-
-    /* QR Code Showcase Banner */
-    .qr-showcase-box {
-      background: linear-gradient(135deg, var(--navy-900) 0%, var(--purple-600) 100%);
-      border-radius: var(--radius-lg);
-      padding: 48px;
-      color: var(--white);
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 32px;
-      align-items: center;
-    }
-
-    @media (min-width: 860px) {
-      .qr-showcase-box {
-        grid-template-columns: 1.4fr 0.8fr;
-        padding: 56px 64px;
-      }
-    }
-
-    .qr-showcase-text h3 {
-      color: var(--white);
-      font-size: 28px;
-      font-weight: 800;
-      margin-bottom: 12px;
-    }
-
-    .qr-showcase-text p {
-      color: rgba(255, 255, 255, 0.75);
-      font-size: 15px;
-      line-height: 1.7;
-      margin-bottom: 24px;
-    }
-
-    .qr-mockup-wrapper {
-      display: flex;
-      justify-content: center;
-    }
-
-    .qr-actual-card {
-      background: var(--white);
-      color: var(--navy-900);
-      padding: 24px;
-      border-radius: var(--radius-md);
-      text-align: center;
-      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-      max-width: 200px;
-    }
-
-    .qr-actual-card svg {
-      width: 140px;
-      height: 140px;
-      margin-bottom: 8px;
-    }
-
-    .qr-actual-card span {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--purple-600);
-    }
-
-    /* ============================================================
-       SECTION 5: HOW IT WORKS (#how)
-    ============================================================ */
-    .how-section {
-      padding: 100px 0;
-      background: var(--lavender-50);
-    }
-
-    .steps-row {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 32px;
-      margin-bottom: 48px;
-      position: relative;
-    }
-
-    .step-card {
-      background: var(--white);
-      border-radius: var(--radius-lg);
-      padding: 36px 30px;
-      box-shadow: var(--shadow-sm);
-      position: relative;
-      border: 1px solid rgba(109, 40, 217, 0.08);
-      text-align: left;
-    }
-
-    .step-badge-num {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: var(--purple-600);
-      color: var(--white);
-      font-family: var(--font-head);
-      font-size: 18px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-      box-shadow: 0 6px 16px rgba(109, 40, 217, 0.3);
-    }
-
-    .step-name {
-      font-size: 19px;
-      font-weight: 700;
-      color: var(--navy-900);
-      margin-bottom: 8px;
-    }
-
-    .step-text {
-      font-size: 14px;
-      color: var(--gray-600);
-      line-height: 1.65;
-    }
-
-    /* ============================================================
-       SECTION 6: ORDER CTA SECTION (#start)
-    ============================================================ */
-    .order-cta-section {
-      padding: 110px 0;
-      background: linear-gradient(135deg, var(--navy-900) 0%, #160733 100%);
-      color: var(--white);
-      text-align: center;
-      position: relative;
-    }
-
-    .order-cta-inner {
-      max-width: 680px;
-      margin: 0 auto;
-    }
-
-    .order-cta-inner h2 {
-      font-size: clamp(32px, 4.2vw, 48px);
-      font-weight: 800;
-      color: var(--white);
-      margin-bottom: 16px;
-    }
-
-    .order-cta-inner p {
-      font-size: 17px;
-      color: rgba(255, 255, 255, 0.75);
-      line-height: 1.7;
-      margin-bottom: 36px;
-    }
-
-    .cta-button-group {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .btn-cta-telegram {
-      background: var(--purple-600);
-      color: var(--white);
-      padding: 16px 36px;
-      border-radius: var(--radius-full);
-      font-family: var(--font-head);
-      font-size: 15px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      transition: all 0.25s ease;
-      box-shadow: 0 10px 30px rgba(109, 40, 217, 0.4);
-    }
-
-    .btn-cta-telegram:hover {
-      background: var(--gold);
-      color: var(--navy-900);
-      transform: translateY(-2px);
-    }
-
-    .btn-cta-email {
-      border: 2px solid rgba(255, 255, 255, 0.25);
-      color: var(--white);
-      padding: 14px 30px;
-      border-radius: var(--radius-full);
-      font-family: var(--font-head);
-      font-size: 15px;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      transition: all 0.25s ease;
-    }
-
-    .btn-cta-email:hover {
-      border-color: var(--white);
-      background: rgba(255, 255, 255, 0.08);
-    }
-
-    /* ============================================================
-       FOOTER
-    ============================================================ */
-    footer {
-      background: var(--navy-800);
-      color: rgba(255, 255, 255, 0.6);
-      padding: 70px 0 36px;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 40px;
-      margin-bottom: 50px;
-    }
-
-    .footer-brand-col {
-      max-width: 280px;
-    }
-
-    .footer-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .footer-logo span {
-      font-family: var(--font-head);
-      font-size: 18px;
-      font-weight: 800;
-      color: var(--white);
-    }
-
-    .footer-tagline {
-      font-size: 13px;
-      line-height: 1.6;
-      color: rgba(255, 255, 255, 0.5);
-    }
-
-    .footer-col h4 {
-      font-size: 13px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--white);
       margin-bottom: 18px;
     }
 
-    .footer-col ul {
+    .btn-sample-view {
+      margin-top: auto;
+      background: var(--purple-600);
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: var(--radius-full);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+      display: block;
+      transition: background 0.2s;
+    }
+
+    .btn-sample-view:hover {
+      background: var(--navy-900);
+    }
+
+    /* ============================================================
+       PRICING PACKAGES (ኦፊሴላዊ የዋጋ ዝርዝር ከሰነዱ)
+    ============================================================ */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .pricing-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px 26px;
+      border: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .pricing-card.featured {
+      background: var(--navy-900);
+      color: var(--white);
+      border-color: var(--gold);
+      box-shadow: 0 20px 60px rgba(36, 16, 79, 0.25);
+    }
+
+    .pricing-card.featured h3, 
+    .pricing-card.featured .pricing-price {
+      color: var(--gold-light);
+    }
+
+    .featured-tag {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: var(--gold);
+      color: var(--navy-900);
+      padding: 4px 14px;
+      border-radius: var(--radius-full);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .pricing-tier-name {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--purple-600);
+      margin-bottom: 6px;
+    }
+
+    .pricing-card.featured .pricing-tier-name {
+      color: var(--gold);
+    }
+
+    .pricing-card h3 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .pricing-price {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--purple-600);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .pricing-price span {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--gray-600);
+    }
+
+    .pricing-card.featured .pricing-price span {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .pricing-features {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 11px;
+      margin: 20px 0 28px;
+      flex-grow: 1;
+      font-size: 13.5px;
     }
 
-    .footer-col a {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.6);
-      transition: color 0.2s;
+    .pricing-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.4;
     }
 
-    .footer-col a:hover {
+    .btn-pricing {
+      background: var(--purple-600);
       color: var(--white);
+      padding: 12px;
+      border-radius: var(--radius-full);
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+      transition: all 0.2s;
     }
 
-    .footer-bottom {
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
-      padding-top: 28px;
+    .btn-pricing:hover {
+      background: var(--navy-900);
+    }
+
+    .pricing-card.featured .btn-pricing {
+      background: var(--gold);
+      color: var(--navy-900);
+    }
+
+    .pricing-card.featured .btn-pricing:hover {
+      background: var(--white);
+    }
+
+    /* Add-ons table box */
+    .addons-box {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-200);
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .addons-box h4 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: var(--navy-900);
+    }
+
+    .addons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .addon-item {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      background: var(--lavender-50);
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .addon-price {
+      color: var(--purple-600);
+      font-weight: 800;
+    }
+
+    /* ============================================================
+       CONTACT / CTA BAND
+    ============================================================ */
+    .cta-band {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--purple-600) 100%);
+      color: var(--white);
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .cta-band h2 {
+      color: var(--white);
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .cta-band p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 16px;
+      max-width: 680px;
+      margin: 0 auto 36px;
+    }
+
+    .cta-links-row {
+      display: flex;
+      justify-content: center;
       flex-wrap: wrap;
       gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .btn-tg-cta {
+      background: #0088CC;
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: var(--radius-full);
+      font-size: 15px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 20px rgba(0, 136, 204, 0.4);
+    }
+
+    .btn-call-cta {
+      background: var(--gold);
+      color: var(--navy-900);
+      padding: 14px 28px;
+      border-radius: var(--radius-full);
+      font-size: 15px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 20px rgba(201, 168, 76, 0.4);
+    }
+
+    /* Social icons row */
+    .social-links-row {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .social-link-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.15);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      transition: all 0.2s;
+    }
+
+    .social-link-btn:hover {
+      background: var(--white);
+      color: var(--navy-900);
+      transform: translateY(-3px);
+    }
+
+    /* Footer */
+    footer {
+      background: #110726;
+      color: rgba(255, 255, 255, 0.65);
+      padding: 40px 0 24px;
       font-size: 13px;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .footer-motto {
-      color: var(--gold-light);
-      font-weight: 600;
-      letter-spacing: 0.05em;
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
     }
 
-    /* Scroll progress indicator */
-    #progress-indicator {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
-      width: 0%;
-      background: linear-gradient(90deg, var(--purple-600), var(--gold));
-      z-index: 9999;
+    .footer-logo img {
+      height: 40px;
+      filter: brightness(0) invert(1);
     }
   </style>
 </head>
 <body id="top">
 
-  <!-- Scroll Progress -->
-  <div id="progress-indicator"></div>
+  <!-- Top Announcement Phone Bar -->
+  <div class="top-bar">
+    <span>📞 አሁኑኑ ይደውሉልን፦ <strong>09 69 21 26 17</strong></span>
+    <span>•</span>
+    <a href="https://t.me/digitalmetrya" target="_blank" rel="noopener">
+      ✈️ ቴሌግራም ላይ ያናግሩን (@digitalmetrya) →
+    </a>
+  </div>
 
-  <!-- ============================================================
-       HEADER
-  ============================================================ -->
+  <!-- Header -->
   <header>
     <div class="container">
       <div class="header-inner">
         <a href="#top" class="brand-logo" aria-label="Digital Metrya">
-          <img src="/public/brand/logo-horizontal.png" alt="Digital Metrya" style="height: 48px; width: auto; object-fit: contain;" />
+          <img src="/public/brand/logo-horizontal.png" alt="Digital Metrya" />
         </a>
 
         <nav class="nav-menu" aria-label="Main Navigation">
-          <a href="#welcome" class="nav-link">About</a>
-          <a href="#templates" class="nav-link">Templates</a>
-          <a href="#services" class="nav-link">Services</a>
-          <a href="#how" class="nav-link">How it works</a>
-          <button id="langToggle" onclick="toggleLanguage()" style="font-size:12px;font-weight:700;padding:6px 14px;border-radius:var(--radius-full);border:1.5px solid rgba(109,40,217,0.25);color:var(--purple-600);cursor:pointer;transition:all 0.2s;background:var(--lavender-50);">
-            EN | አማ
-          </button>
+          <a href="#about" class="nav-link">ስለ እኛ</a>
+          <a href="#services" class="nav-link">ምን እንሰራለን?</a>
+          <a href="#comparison" class="nav-link">ወረቀት ወይስ ዲጂታል?</a>
+          <a href="#samples" class="nav-link">ናሙናዎች</a>
+          <a href="#pricing" class="nav-link">ዋጋዎች (Packages)</a>
+          <a href="tel:+251969212617" class="phone-pill">
+            📞 09 69 21 26 17
+          </a>
           <a href="https://t.me/digitalmetrya" target="_blank" rel="noopener" class="btn-nav-primary">
-            Get started
+            ይዘዙ (Order)
           </a>
         </nav>
 
@@ -1320,204 +1147,152 @@
 
   <!-- Mobile Drawer -->
   <div class="mobile-drawer" id="mobileDrawer">
-    <a href="#welcome" onclick="closeDrawer()">About</a>
-    <a href="#templates" onclick="closeDrawer()">Templates</a>
-    <a href="#services" onclick="closeDrawer()">Services</a>
-    <a href="#how" onclick="closeDrawer()">How it works</a>
-    <a href="https://t.me/digitalmetrya" target="_blank" class="btn-main" style="text-align:center;justify-content:center;margin-top:10px;">Get started now</a>
+    <a href="#about" onclick="closeDrawer()">ስለ እኛ (About)</a>
+    <a href="#services" onclick="closeDrawer()">ምን እንሰራለን? (Services)</a>
+    <a href="#comparison" onclick="closeDrawer()">ወረቀት ወይስ ዲጂታል? (Paper vs Digital)</a>
+    <a href="#samples" onclick="closeDrawer()">ናሙናዎች (Samples)</a>
+    <a href="#pricing" onclick="closeDrawer()">ዋጋዎች (Pricing)</a>
+    <a href="tel:+251969212617" class="phone-pill" style="justify-content:center;">
+      📞 09 69 21 26 17
+    </a>
+    <a href="https://t.me/digitalmetrya" target="_blank" class="btn-hero-primary" style="justify-content:center;">
+      በቴሌግራም ይዘዙ (Order)
+    </a>
   </div>
 
   <!-- ============================================================
-       HERO SECTION
+       HERO SECTION: 3 Overlapping Mobiles
   ============================================================ -->
   <section class="hero-section">
     <div class="container">
-      <div class="hero-grid">
-        <div class="hero-content">
-          <div class="badge">
-            <span class="badge-dot"></span>
-            Digital Invitations · Ethiopia &amp; Beyond
-          </div>
-
-          <h1 class="hero-h1">
-            Turn special moments into <span>stunning invitation websites</span>
-          </h1>
-
-          <p class="hero-subtitle">
-            Beautiful, modern and interactive invitations for weddings, graduations, birthdays and every celebration in between. All in one link your guests will love.
-          </p>
-
-          <div class="hero-ctas">
-            <a href="https://t.me/digitalmetrya" target="_blank" rel="noopener" class="btn-main">
-              Get started now
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-            <a href="#templates" class="btn-outline">
-              View templates
-            </a>
-          </div>
-
-          <!-- Feature pills (from user copy) -->
-          <div class="hero-pills">
-            <div class="pill-item">
-              <span class="pill-title">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-                Ready-made templates
-              </span>
-              <span class="pill-desc">Pick a design, make it yours</span>
-            </div>
-            <div class="pill-item">
-              <span class="pill-title">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-                Mobile first
-              </span>
-              <span class="pill-desc">Looks right on any device</span>
-            </div>
-            <div class="pill-item">
-              <span class="pill-title">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-                Easy sharing
-              </span>
-              <span class="pill-desc">Send by link or QR code</span>
-            </div>
-          </div>
+      <div class="hero-text-center">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          ዘመናዊ የክብረ በዓል ዲጂታል መጥሪያዎች · Digital Metrya
         </div>
 
-        <!-- Hero Visual: Phone Mockup showcasing Tamirat & Deborah work -->
-        <div class="hero-visual">
-          <!-- RSVP Floating Metric Card -->
-          <div class="float-card float-rsvp">
-            <div class="float-icon">🎉</div>
-            <div>
-              <div class="float-num">127</div>
-              <div class="float-txt">guests confirmed</div>
+        <h1 class="hero-h1">
+          ለሰርግዎ፣ ለምርቃትዎ፣ ለልደትዎ ወይም ለማንኛውም ልዩ ድግስዎ <span>እንግዶችዎን በዘመናዊ እና በተዋበ ዲጂታል መንገድ ይጥሩ!</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Invite your guests to your wedding, graduation, birthday, album launch, or any other special celebration in a modern and elegant digital way! All with RSVP, Google Maps directions, photo gallery, countdown, and music in one simple link.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="https://t.me/digitalmetrya" target="_blank" rel="noopener" class="btn-hero-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/></svg>
+            በቴሌግራም ይዘዙ (@digitalmetrya)
+          </a>
+          <a href="#samples" class="btn-hero-outline">
+            የቀደሙ ስራዎችን ይመልከቱ →
+          </a>
+          <a href="tel:+251969212617" class="btn-hero-outline" style="border-color:var(--gold);color:var(--navy-900);">
+            📞 09 69 21 26 17
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 Overlapping Mobiles Display -->
+      <div class="mobiles-stage-wrapper">
+        <div class="stage-badge badge-left-floating">
+          <span>🎉</span> 127 እንግዶች ተመዝግበዋል (RSVP)
+        </div>
+
+        <div class="mobiles-stage">
+          <!-- 1. Left Mobile: Album Launch -->
+          <div class="mockup-phone phone-left">
+            <div class="phone-screen-content">
+              <div class="phone-notch"></div>
+              <div style="font-size:9px;text-transform:uppercase;color:var(--purple-400);font-weight:700;letter-spacing:0.1em;">🎵 የአልበም ምርቃት</div>
+              <div style="font-size:16px;font-weight:800;margin:6px 0;">Dawit &amp; Friends</div>
+              <div style="font-size:10px;opacity:0.75;">New Album Launching Event</div>
+              <div style="margin:16px auto;width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:24px;">💿</div>
+              <div style="font-size:11px;font-weight:700;margin-bottom:8px;">ታህሳስ 15 · Skylight Hotel</div>
+              <div style="background:var(--purple-600);color:#fff;border-radius:999px;padding:6px 12px;font-size:10px;font-weight:700;margin-top:auto;">ቦታ ይያዙ (Reserve Seat)</div>
             </div>
           </div>
 
-          <!-- Main Phone Mockup -->
-          <div class="phone-mockup">
-            <div class="phone-top-bar"></div>
-            <div class="phone-screen">
-              <div>
-                <div class="screen-eyebrow">The wedding of</div>
-                <div class="screen-names">
-                  Tamirat
-                  <em>&amp;</em>
-                  Deborah
-                </div>
-                <div class="screen-divider"></div>
-                <div class="screen-date">28 . 12 . 2026</div>
-                <div class="screen-venue">Sheraton Addis, Addis Ababa</div>
+          <!-- 2. Center Mobile: Tamirat & Deborah Wedding (Hero Feature) -->
+          <div class="mockup-phone phone-center">
+            <div class="phone-screen-content">
+              <div class="phone-notch"></div>
+              <div style="font-size:9px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);font-weight:700;">የሰርግ ጥሪ · Wedding Invite</div>
+              <div style="font-family:var(--font-script);font-size:20px;color:var(--navy-900);font-weight:800;margin:4px 0;">Tamirat &amp; Deborah</div>
+              <div style="width:30px;height:1px;background:var(--gold);margin:4px auto 8px;"></div>
+              
+              <!-- Couple photo snippet -->
+              <div style="border-radius:12px;overflow:hidden;height:140px;margin-bottom:8px;">
+                <img src="/public/samples/tamirat-deborah-phone.jpg" alt="Tamirat & Deborah" style="width:100%;height:100%;object-fit:cover;" />
               </div>
 
-              <!-- Live Countdown -->
-              <div class="screen-timer">
-                <div class="screen-timer-col">
-                  <span class="timer-num" id="hero-cd-days">037</span>
-                  <span class="timer-lbl">Days</span>
-                </div>
-                <div class="screen-timer-col">
-                  <span class="timer-num" id="hero-cd-hours">14</span>
-                  <span class="timer-lbl">Hours</span>
-                </div>
-                <div class="screen-timer-col">
-                  <span class="timer-num" id="hero-cd-mins">22</span>
-                  <span class="timer-lbl">Mins</span>
-                </div>
-              </div>
+              <div style="font-size:11px;font-weight:800;color:var(--navy-900);">ታህሳስ ፳፩ ቀን ፳፻፲፱ ዓ.ም</div>
+              <div style="font-size:10px;color:var(--gray-600);margin-bottom:8px;">Sheraton Addis, Addis Ababa</div>
 
-              <a href="/wedding" onclick="event.preventDefault(); openDeviceModal('/wedding', 'Tamirat &amp; Deborah Wedding');" class="screen-btn">
-                Tap to explore preview →
+              <a href="/wedding" target="_blank" style="background:var(--purple-600);color:#fff;border-radius:999px;padding:8px 14px;font-size:11px;font-weight:700;display:block;margin-top:auto;">
+                ድግሱን በቀጥታ ይጎብኙ (Live Demo) →
               </a>
             </div>
           </div>
 
-          <!-- QR Floating Metric Card -->
-          <div class="float-card float-qr">
-            <div class="float-icon">🔗</div>
-            <div>
-              <div class="float-num">1 link</div>
-              <div class="float-txt">shared by message or QR</div>
+          <!-- 3. Right Mobile: Graduation -->
+          <div class="mockup-phone phone-right">
+            <div class="phone-screen-content">
+              <div class="phone-notch"></div>
+              <div style="font-size:9px;text-transform:uppercase;color:#93C5FD;font-weight:700;letter-spacing:0.1em;">🎓 የምርቃት ጥሪ</div>
+              <div style="font-size:16px;font-weight:800;margin:6px 0;">Class of 2027</div>
+              <div style="font-size:10px;opacity:0.75;">Yonas Tadesse · AAU</div>
+              <div style="margin:16px auto;width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:24px;">🎓</div>
+              <div style="font-size:11px;font-weight:700;margin-bottom:8px;">ሰኔ 18 · Grand Hall</div>
+              <div style="background:#2563EB;color:#fff;border-radius:999px;padding:6px 12px;font-size:10px;font-weight:700;margin-top:auto;">ይምጡ ያክብሩ (RSVP)</div>
             </div>
           </div>
+        </div>
+
+        <div class="stage-badge badge-right-floating">
+          <span>📲</span> 1 ሊንክ እና QR ኮድ ለሁሉም እንግዳ
         </div>
       </div>
     </div>
   </section>
 
   <!-- ============================================================
-       SECTION 2: ABOUT / WELCOME SECTION (#welcome)
-  ============================================================ */
-  <section class="welcome-section" id="welcome">
+       SECTION: WHAT IS DIGITAL METRYA (ስለ እኛ)
+  ============================================================ -->
+  <section class="section section-alt" id="about">
     <div class="container">
-      <div class="welcome-grid">
+      <div class="about-grid">
         <div>
-          <div class="badge">Welcome to Digital Metrya</div>
+          <div class="badge">ስለ እኛ · About Digital Metrya</div>
           <h2 class="section-title">
-            We turn your event details into an experience your guests will remember
+            ዲጂታል ሜትርያ ምንድን ነው?
           </h2>
           <p class="section-desc">
-            We design modern, interactive invitation websites for your special moments, from elegant weddings to joyful birthdays. You tell us the story. We turn it into a site your guests can open, explore and answer in seconds.
+            <strong>ዲጂታል ሜትርያ (Digital Metrya)</strong> ለሰርግ፣ ለምርቃት፣ ለልደት፣ ለአልበም እና ለመጽሐፍ ምርቃት እንዲሁም ለተለያዩ ክብረ በዓላት ዘመናዊ፣ ውብ እና ተወዳጅ የሆኑ የዲጂታል ጥሪ ካርዶችን እና የተሟሉ ድረ-ገጾችን የሚያዘጋጅ የፈጠራ ስቱዲዮ ነው።
+          </p>
+          <p class="section-desc" style="margin-top:12px;">
+            ባህላዊውን የወረቀት ጥሪ በማዘመን እንግዶችዎ በስልካቸው በቀላሉ የሚከፍቱት፣ የጉግል ካርታ አቅጣጫ (Google Maps)፣ ሰዓት ቆጣሪ፣ ፎቶዎች፣ ሙዚቃ እና የእንግዶች መመዝገቢያ (RSVP) የያዘ ድንቅ ድረ-ገጽ እና ካርድ እናዘጋጅልዎታለን።
           </p>
 
-          <div class="welcome-features">
-            <div class="wf-item">
-              <span class="wf-title">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                Elegant designs
-              </span>
-              <span class="wf-desc">Clean, personal and polished.</span>
-            </div>
-            <div class="wf-item">
-              <span class="wf-title">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                Modern templates
-              </span>
-              <span class="wf-desc">A starting point for any occasion.</span>
-            </div>
-            <div class="wf-item">
-              <span class="wf-title">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                Easy to use
-              </span>
-              <span class="wf-desc">Update details any time.</span>
-            </div>
-            <div class="wf-item">
-              <span class="wf-title">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                Uniquely yours
-              </span>
-              <span class="wf-desc">Colors, words and photos that fit you.</span>
-            </div>
+          <h4 style="font-size:15px;margin-top:20px;font-weight:700;">የምናዘጋጃቸው የክብረ በዓል ጥሪዎች፦</h4>
+          <div class="occasions-pills-list">
+            <span class="occasion-pill">💍 ሰርግ እና መልስ (Weddings)</span>
+            <span class="occasion-pill">🎓 የምርቃት ዝግጅቶች (Graduations)</span>
+            <span class="occasion-pill">🎂 የልደት ድግሶች (Birthdays)</span>
+            <span class="occasion-pill">🎶 የአልበም ምርቃት (Album Launch)</span>
+            <span class="occasion-pill">📖 የመጽሐፍ ምርቃት (Book Releases)</span>
+            <span class="occasion-pill">👶 የሕፃናት ድግስ (Baby Showers)</span>
+            <span class="occasion-pill">✨ ማንኛውም ልዩ ክብረ በዓል</span>
           </div>
 
-          <a href="#how" class="btn-outline">
-            Learn how it works →
+          <a href="https://t.me/digitalmetrya" target="_blank" rel="noopener" class="btn-hero-primary">
+            አሁኑኑ ይዘዙን (Contact Us) →
           </a>
         </div>
 
-        <!-- Right Side: Preview Invitation Card -->
         <div>
-          <div class="invitation-preview-card">
-            <div class="inv-card-header">
-              <span class="inv-card-eyebrow">You are invited</span>
-              <h3 class="inv-card-couple">Tamirat &amp; Deborah</h3>
-              <p class="inv-card-sub">Every great event begins with a beautiful invitation</p>
-            </div>
-
-            <ul class="inv-card-menu">
-              <li>Our story <span>›</span></li>
-              <li>Event details &amp; schedule <span>›</span></li>
-              <li>Photo &amp; video gallery <span>›</span></li>
-              <li>RSVP &amp; guest confirmation <span>›</span></li>
-              <li>Interactive location map <span>›</span></li>
-            </ul>
-
-            <div style="text-align: center;">
-              <button onclick="openDeviceModal('/wedding', 'Tamirat &amp; Deborah Wedding')" class="btn-main" style="width: 100%; justify-content: center;">
-                Open Live Wedding Sample 💍
-              </button>
-            </div>
+          <div class="about-card-banner">
+            <img src="/public/samples/digital-metrya-couple.jpg" alt="Digital Metrya — ዲጂታል መጥሪያ" />
           </div>
         </div>
       </div>
@@ -1525,416 +1300,399 @@
   </section>
 
   <!-- ============================================================
-       SECTION 3: TEMPLATES & CLIENT WORK PREVIEW (#templates)
+       SECTION: WHAT WE DO (አገልግሎቶቻችን)
   ============================================================ -->
-  <section class="templates-section" id="templates">
+  <section class="section" id="services">
     <div class="container">
-      <div class="section-header-center">
-        <div class="badge">Templates &amp; Portfolio</div>
-        <h2 class="section-title">One design for every celebration</h2>
+      <div class="section-header">
+        <div class="badge">አገልግሎቶቻችን · What We Do</div>
+        <h2 class="section-title">ምን እናዘጋጅልዎታለን?</h2>
         <p class="section-desc">
-          Weddings, graduations, birthdays and more. Start from a template and make every detail yours.
+          ለእርስዎ ክብረ በዓል የሚያስፈልጉዎትን ሁሉንም ዲጂታል የጥሪ አማራጮች በአንድ ቦታ ያገኛሉ
         </p>
       </div>
 
-      <!-- Filters -->
-      <div class="template-filter">
-        <button class="filter-btn active" onclick="filterTemplates('all', this)">All Celebrations</button>
-        <button class="filter-btn" onclick="filterTemplates('wedding', this)">💍 Weddings</button>
-        <button class="filter-btn" onclick="filterTemplates('graduation', this)">🎓 Graduations</button>
-        <button class="filter-btn" onclick="filterTemplates('birthday', this)">🎂 Birthdays</button>
-      </div>
-
-      <!-- Templates Grid -->
-      <div class="templates-grid">
-        <!-- 1. Featured Work: Tamirat & Deborah Wedding -->
-        <div class="template-card featured-work" data-cat="wedding">
-          <div class="featured-badge">⭐ Live Sample Work</div>
-          <div class="card-preview preview-wedding">
-            <div class="mini-phone">
-              <div class="mini-screen">
-                <div>
-                  <div style="font-size:7px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);font-weight:700">Together Forever</div>
-                  <div style="font-family:var(--font-script);font-size:16px;color:var(--navy-900);font-weight:700;margin:4px 0">Tamirat &amp; Deborah</div>
-                  <div style="font-size:8px;color:var(--gray-600)">28 . 12 . 2026</div>
-                </div>
-                <div style="background:var(--lavender-100);padding:4px;border-radius:6px;font-size:8px;color:var(--purple-600);font-weight:700">Sheraton Addis</div>
-                <div style="background:var(--purple-600);color:#fff;border-radius:999px;padding:5px;font-size:8px;font-weight:700">RSVP Confirmed</div>
-              </div>
-            </div>
-          </div>
-          <div class="card-body">
-            <span class="card-category">Wedding</span>
-            <h3 class="card-title">Tamirat &amp; Deborah</h3>
-            <p class="card-meta">28 . 12 . 2026 · Sheraton Addis, Addis Ababa · Full interactive showcase with RSVP, map, and timeline.</p>
-            <div class="card-actions">
-              <button onclick="openDeviceModal('/wedding', 'Tamirat &amp; Deborah Wedding')" class="btn-preview-link">
-                View Live Demo →
-              </button>
-              <a href="https://t.me/digitalmetrya" target="_blank" class="btn-preview-secondary">
-                Order
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 2. Graduation: Class of 2027 -->
-        <div class="template-card" data-cat="graduation">
-          <div class="card-preview preview-grad">
-            <div class="mini-phone">
-              <div class="mini-screen">
-                <div>
-                  <div style="font-size:7px;letter-spacing:0.15em;text-transform:uppercase;color:#1E3A8A;font-weight:700">Class of 2027</div>
-                  <div style="font-family:var(--font-head);font-size:14px;color:#1E3A8A;font-weight:800;margin:4px 0">Yonas Tadesse</div>
-                  <div style="font-size:8px;color:var(--gray-600)">25 . 06 . 2027</div>
-                </div>
-                <div style="background:#E0E7FF;padding:4px;border-radius:6px;font-size:8px;color:#1E3A8A;font-weight:700">AAU Ceremony</div>
-                <div style="background:#1E3A8A;color:#fff;border-radius:999px;padding:5px;font-size:8px;font-weight:700">RSVP Now</div>
-              </div>
-            </div>
-          </div>
-          <div class="card-body">
-            <span class="card-category">Graduation</span>
-            <h3 class="card-title">Class of 2027</h3>
-            <p class="card-meta">25 . 06 . 2027 · AAU Grand Hall · Celebrate this milestone with family, mentors, and friends.</p>
-            <div class="card-actions">
-              <a href="https://t.me/digitalmetrya" target="_blank" class="btn-preview-link">
-                Preview Template →
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3. Wedding: Selam & Abebe -->
-        <div class="template-card" data-cat="wedding">
-          <div class="card-preview preview-wedding">
-            <div class="mini-phone">
-              <div class="mini-screen">
-                <div>
-                  <div style="font-size:7px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);font-weight:700">The Wedding of</div>
-                  <div style="font-family:var(--font-script);font-size:16px;color:var(--navy-900);font-weight:700;margin:4px 0">Selam &amp; Abebe</div>
-                  <div style="font-size:8px;color:var(--gray-600)">12 . 06 . 2027</div>
-                </div>
-                <div style="background:var(--lavender-100);padding:4px;border-radius:6px;font-size:8px;color:var(--purple-600);font-weight:700">Skyline Hotel</div>
-                <div style="background:var(--purple-600);color:#fff;border-radius:999px;padding:5px;font-size:8px;font-weight:700">RSVP</div>
-              </div>
-            </div>
-          </div>
-          <div class="card-body">
-            <span class="card-category">Wedding</span>
-            <h3 class="card-title">Selam &amp; Abebe</h3>
-            <p class="card-meta">12 . 06 . 2027 · Skyline Hotel, Addis Ababa · Traditional &amp; modern blend with photo gallery.</p>
-            <div class="card-actions">
-              <a href="/wedding" class="btn-preview-link">
-                Preview Template →
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4. Birthday: Zoe's 7th Birthday Party -->
-        <div class="template-card" data-cat="birthday">
-          <div class="card-preview preview-birthday">
-            <div class="mini-phone">
-              <div class="mini-screen">
-                <div>
-                  <div style="font-size:7px;letter-spacing:0.15em;text-transform:uppercase;color:#E07B39;font-weight:700">Happy Birthday</div>
-                  <div style="font-family:var(--font-head);font-size:16px;color:#7C2D12;font-weight:800;margin:4px 0">Zoe's 7th!</div>
-                  <div style="font-size:8px;color:var(--gray-600)">04 . 07 . 2027</div>
-                </div>
-                <div style="background:#FED7AA;padding:4px;border-radius:6px;font-size:8px;color:#C2410C;font-weight:700">Addis Fun Zone</div>
-                <div style="background:#E07B39;color:#fff;border-radius:999px;padding:5px;font-size:8px;font-weight:700">Join Party</div>
-              </div>
-            </div>
-          </div>
-          <div class="card-body">
-            <span class="card-category">Birthday</span>
-            <h3 class="card-title">Zoe's 7th Birthday</h3>
-            <p class="card-meta">04 . 07 . 2027 · Addis Fun Zone · Joyful colors, countdown, location map, and easy guest RSVP.</p>
-            <div class="card-actions">
-              <a href="https://t.me/digitalmetrya" target="_blank" class="btn-preview-link">
-                Preview Template →
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       SECTION 4: SERVICES & FEATURES (#services)
-  ============================================================ -->
-  <section class="services-section" id="services">
-    <div class="container">
-      <div class="section-header-center">
-        <div class="badge">Features &amp; Services</div>
-        <h2 class="section-title">More than just invitations</h2>
-        <p class="section-desc">
-          Everything you need to plan, share and remember your event, in one place.
-        </p>
-      </div>
-
-      <!-- 6 Service Cards (from yeneserg reference) -->
       <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">🎨</div>
-          <h3 class="service-title">Custom designs</h3>
-          <p class="service-desc">Designs shaped around your event and your personal story. We don't just paste details — we tailor colors and typography to your taste.</p>
+        <div class="service-box">
+          <span class="service-box-icon">🌐</span>
+          <h3>የተሟላ የግብዣ ድረ-ገጽ</h3>
+          <p>በስልኮች ላይ በፍጥነት የሚከፈት፣ የዝግጅቱን ሙሉ መረጃ፣ የፍቅር ታሪክ፣ ፎቶዎች፣ የጀርባ ሙዚቃ እና የሰዓት ቆጣሪ የያዘ ድረ-ገጽ።</p>
         </div>
 
-        <div class="service-card">
-          <div class="service-icon">📊</div>
-          <h3 class="service-title">RSVP tracking</h3>
-          <p class="service-desc">See who is coming, as the answers arrive in real time. Download your guest list or receive instant notifications on Telegram.</p>
+        <div class="service-box">
+          <span class="service-box-icon">📍</span>
+          <h3>የጉግል ካርታ አቅጣጫ (Map)</h3>
+          <p>እንግዶችዎ መንገድ ሳይጠፋባቸው ወይም ደውለው ሳይጠይቁ በአንድ ንክኪ በቀጥታ ወደ አዳራሹ የሚወስድ የGoogle Maps አቅጣጫ።</p>
         </div>
 
-        <div class="service-card">
-          <div class="service-icon">📲</div>
-          <h3 class="service-title">Guest check-in</h3>
-          <p class="service-desc">Scan a QR code for smooth, VIP entry on the big day. Perfect for reserved seating and avoiding gate confusion.</p>
+        <div class="service-box">
+          <span class="service-box-icon">💌</span>
+          <h3>የእንግዶች ምዝገባ (RSVP)</h3>
+          <p>እንግዶች መምጣት አለመምጣታቸውን ወዲያውኑ ይመዘግባሉ፤ ማሳወቂያው በቀጥታ ወደ ቴሌግራምዎ ይደርስዎታል፤ ለምግብ እና መቀመጫ ዝግጅት ይረዳል።</p>
         </div>
 
-        <div class="service-card">
-          <div class="service-icon">📸</div>
-          <h3 class="service-title">Photo and video sharing</h3>
-          <p class="service-desc">Let guests add their own candid moments to your community gallery before, during, and after the celebration.</p>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon">📍</div>
-          <h3 class="service-title">Event details</h3>
-          <p class="service-desc">Schedule, Google Maps directions, dress code, Ethiopian calendar dates, and everything else your guests ask.</p>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon">🤝</div>
-          <h3 class="service-title">Ongoing support</h3>
-          <p class="service-desc">We are with you at every step, before and after the day. Update time or venue with one message and all links refresh instantly.</p>
+        <div class="service-box">
+          <span class="service-box-icon">📲</span>
+          <h3>ዲጂታል ጥሪ ካርድ እና QR ኮድ</h3>
+          <p>በቴሌግራም እና ዋትስአፕ በቀላሉ የሚላክ ከፍተኛ ጥራት ያለው የጥሪ ካርድ (JPG/PDF) እንዲሁም በበር ላይ የሚቃኝ VIP QR ኮድ።</p>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- QR Code Banner -->
-      <div class="qr-showcase-box">
-        <div class="qr-showcase-text">
-          <h3>You're invited! Tap to open your invitation</h3>
-          <p>
-            Every invitation comes with a unique, high-resolution QR code and a memorable short link. Print it on physical cards, display it at venue entrances, or send it directly on Telegram and WhatsApp.
-          </p>
-          <a href="/wedding" class="btn-main" style="background:var(--white);color:var(--navy-900);">
-            Test Live QR Preview →
+  <!-- ============================================================
+       SECTION: PAPER VS DIGITAL (የወረቀት ጥሪ ጉዳቶች vs የዲጂታል መጥሪያ መፍትሄዎች)
+  ============================================================ -->
+  <section class="section section-alt" id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">ንጽጽር · The Problem &amp; Solution</div>
+        <h2 class="section-title">የወረቀት ጥሪ ካርድ ችግሮች vs የዲጂታል መጥሪያ ጥቅሞች</h2>
+        <p class="section-desc">
+          የድሮው የወረቀት ጥሪ ካርድ ብዙ ወጪ እና ድካም ያስከትላል፤ ዲጂታል ሜትርያ ዘመናዊ መፍትሄን ይዞልዎታል
+        </p>
+      </div>
+
+      <div class="comparison-wrapper">
+        <!-- Paper Card Disadvantages -->
+        <div class="comp-card comp-card-paper">
+          <div class="comp-head">
+            <span>❌</span> የወረቀት ጥሪ ካርድ ጉዳቶች (Paper Disadvantages)
+          </div>
+          <ul class="comp-list">
+            <li>
+              <span class="comp-icon-bad">✕</span>
+              <span><strong>ከፍተኛ የማተሚያ እና የማዳረስ ወጪ፦</strong> ብዙ ሺህ ብር ለህትመት እና ካርዶችን ለሰው በእጅ ለማዳረስ ማውጣት።</span>
+            </li>
+            <li>
+              <span class="comp-icon-bad">✕</span>
+              <span><strong>ማስተካከል አይቻልም፦</strong> አንዴ ከታተመ በኋላ አዳራሽ፣ ቀን ወይም ሰዓት ቢቀየር እንደገና ማተም ግድ ይላል።</span>
+            </li>
+            <li>
+              <span class="comp-icon-bad">✕</span>
+              <span><strong>እንግዶች ይረሱታል፦</strong> ካርዱ ቤት ይቀራል፣ ይጠፋል፣ ወይም ቀኑን እና ሰዓቱን ይረሱታል።</span>
+            </li>
+            <li>
+              <span class="comp-icon-bad">✕</span>
+              <span><strong>የአድራሻ ካርታ የለውም፦</strong> እንግዶች አዳራሹን ለማግኘት ደውለው ያስቸግራሉ ወይም መንገድ ይጠፋባቸዋል።</span>
+            </li>
+            <li>
+              <span class="comp-icon-bad">✕</span>
+              <span><strong>እንግዶች እንደሚመጡ ማወቅ አይቻልም፦</strong> ስንት ሰው እንደሚመጣ እርግጠኛ ሳይሆኑ ምግብ እና መጠጥ ማዘጋጀት።</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Digital Solution -->
+        <div class="comp-card comp-card-digital">
+          <div class="comp-head">
+            <span>✨</span> የዲጂታል ሜትርያ መፍትሄዎች (Digital Metrya Solutions)
+          </div>
+          <ul class="comp-list">
+            <li>
+              <span class="comp-icon-good">✓</span>
+              <span><strong>በሰከንዶች ውስጥ ይዳረሳል፦</strong> በአንድ አጭር ሊንክ እና QR ኮድ በመቶዎች ለሚቆጠሩ እንግዶች በቴሌግራም/ዋትስአፕ ይደርሳል።</span>
+            </li>
+            <li>
+              <span class="comp-icon-good">✓</span>
+              <span><strong>በቀላሉ የሚስተካከል፦</strong> ቀን፣ ሰዓት ወይም አዳራሽ ቢቀየር በቅጽበት ይዘምናል፤ እንግዶች አዲሱን መረጃ ያያሉ።</span>
+            </li>
+            <li>
+              <span class="comp-icon-good">✓</span>
+              <span><strong>ሁልጊዜ በስልካቸው አለ፦</strong> እንግዶች በየትኛውም ሰዓት በኪሳቸው ካለው ስልክ መረጃውን ማግኘት ይችላሉ።</span>
+            </li>
+            <li>
+              <span class="comp-icon-good">✓</span>
+              <span><strong>የቀጥታ Google Maps አቅጣጫ፦</strong> አንድ ጊዜ በመንካት በቀጥታ ወደ አዳራሹ በር ድረስ ይመራቸዋል።</span>
+            </li>
+            <li>
+              <span class="comp-icon-good">✓</span>
+              <span><strong>የእንግዶች ምዝገባ (RSVP)፦</strong> ማን እንደሚመጣ በቅድሚያ በማወቅ ለምግብ፣ መጠጥ እና ጠረጴዛ ያለምንም ብክነት መዘጋጀት።</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION: PREVIOUS WORK SAMPLES (የቀደሙ ስራዎቻችን ናሙናዎች)
+  ============================================================ -->
+  <section class="section" id="samples">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">ናሙናዎች · Previous Works</div>
+        <h2 class="section-title">የቀደሙ ስራዎቻችን ናሙናዎች</h2>
+        <p class="section-desc">
+          ለደንበኞቻችን ያዘጋጀናቸውን እውነተኛ እና ውብ የሆኑ የዲጂታል ጥሪ ድረ-ገጾች እና ካርዶች ይመልከቱ
+        </p>
+      </div>
+
+      <div class="samples-grid">
+        <!-- Sample 1: Tamirat & Deborah Wedding -->
+        <div class="sample-card">
+          <div class="sample-image-box">
+            <span class="sample-badge-tag">የሰርግ ጥሪ</span>
+            <img src="/public/samples/tamirat-deborah-phone.jpg" alt="Tamirat & Deborah Wedding" />
+          </div>
+          <div class="sample-body">
+            <h3>Tamirat &amp; Deborah</h3>
+            <p>የሰርግ ሙሉ መረጃ፣ ሰዓት ቆጣሪ፣ የጉግል ካርታ አቅጣጫ፣ የፍቅር ታሪክ እና የእንግዶች መመዝገቢያ (RSVP) ያካተተ የተሟላ ድረ-ገጽ።</p>
+            <a href="/wedding" target="_blank" class="btn-sample-view">
+              የሰርግ ድረ-ገጹን ይጎብኙ (Live Demo) →
+            </a>
+          </div>
+        </div>
+
+        <!-- Sample 2: Music / Album Launch -->
+        <div class="sample-card">
+          <div class="sample-image-box" style="background:#1E0B38;color:#FFF;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+            <span class="sample-badge-tag">የአልበም ምርቃት</span>
+            <div style="font-size:48px;margin-bottom:8px;">💿</div>
+            <div style="font-size:18px;font-weight:800;color:var(--gold-light);">Dawit &amp; Friends</div>
+            <div style="font-size:12px;opacity:0.8;">New Album Release Ceremony</div>
+          </div>
+          <div class="sample-body">
+            <h3>የአልበም ምርቃት ጥሪ</h3>
+            <p>የአልበም ዝግጅት፣ የትራክ ዝርዝር፣ የአዳራሽ አድራሻ እና የታዳሚዎች መቀመጫ ማስያዣ የያዘ ማራኪ ዲጂታል ጥሪ።</p>
+            <a href="https://t.me/digitalmetrya" target="_blank" class="btn-sample-view">
+              ናሙና ይጠይቁ (Request Demo) →
+            </a>
+          </div>
+        </div>
+
+        <!-- Sample 3: Graduation -->
+        <div class="sample-card">
+          <div class="sample-image-box" style="background:#0F172A;color:#FFF;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+            <span class="sample-badge-tag">የምርቃት ጥሪ</span>
+            <div style="font-size:48px;margin-bottom:8px;">🎓</div>
+            <div style="font-size:18px;font-weight:800;color:#93C5FD;">Class of 2027</div>
+            <div style="font-size:12px;opacity:0.8;">AAU Graduation Ceremony</div>
+          </div>
+          <div class="sample-body">
+            <h3>የምርቃት ጥሪ ድረ-ገጽ</h3>
+            <p>የምርቃት ቀን፣ የቤተሰብ እና የጓደኞች ግብዣ፣ የመሰብሰቢያ ቦታ እና የእንኳን አደረሳችሁ መልካም ምኞት መጻፊያ።</p>
+            <a href="https://t.me/digitalmetrya" target="_blank" class="btn-sample-view">
+              ናሙና ይጠይቁ (Request Demo) →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION: OFFICIAL PRICING PACKAGES (የሰርግ ዲጂታል ጥሪ ፓኬጆች የዋጋ ዝርዝር)
+  ============================================================ -->
+  <section class="section section-alt" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">የዋጋ ዝርዝር · Pricing Packages</div>
+        <h2 class="section-title">የሰርግ ዲጂታል ጥሪ ፓኬጆች እና ዋጋዎች</h2>
+        <p class="section-desc">
+          ከፍላጎትዎ እና ከዝግጅትዎ ጋር የሚስማማውን ምርጥ ፓኬጅ ይምረጡ (ዋጋዎች በኢትዮጵያ ብር)
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- 1. Essential (መሰረታዊ) -->
+        <div class="pricing-card">
+          <div class="pricing-tier-name">መሰረታዊ (Essential)</div>
+          <h3>መሰረታዊ</h3>
+          <div class="pricing-price">6,000 <span>ብር (ETB)</span></div>
+          <p style="font-size:13px;color:var(--gray-600);">ለቀላል ዝግጅት እና አነስተኛ ድግስ</p>
+          <ul class="pricing-features">
+            <li>✓ ዝግጁ ቴምፕሌት በስምዎ የተዘጋጀ</li>
+            <li>✓ የሰርጉ ሙሉ መረጃ እና ሰዓት ቆጣሪ</li>
+            <li>✓ መደበኛ ጥሪ ካርድ (JPG)</li>
+            <li>✓ 1 ዝግጅት እና 1 ቋንቋ</li>
+            <li>✓ እስከ 5 ፎቶዎች (Gallery)</li>
+            <li>✓ ቀላል ፕሮግራም</li>
+            <li>✓ መሰረታዊ RSVP (እመጣለሁ/አልመጣም)</li>
+            <li>✓ ቀላል ዝርዝር (በSheet ማውረድ)</li>
+            <li>✓ 3 ወራት የሚቆይበት ጊዜ</li>
+            <li>✓ 1 ዙር ማስተካከያ</li>
+          </ul>
+          <a href="https://t.me/digitalmetrya?text=መሰረታዊ%20ፓኬጅ%20(6,000%20ብር)%20ማዘዝ%20እፈልጋለሁ" target="_blank" class="btn-pricing">
+            መሰረታዊን ይዘዙ (6,000 ብር)
           </a>
         </div>
-        <div class="qr-mockup-wrapper">
-          <div class="qr-actual-card">
-            <!-- Scannable-style QR SVG -->
-            <svg viewBox="0 0 100 100" fill="currentColor">
-              <!-- Corner Finder 1 -->
-              <rect x="5" y="5" width="25" height="25" fill="#24104F" rx="3"/>
-              <rect x="10" y="10" width="15" height="15" fill="#FFFFFF" rx="1"/>
-              <rect x="13" y="13" width="9" height="9" fill="#24104F" rx="1"/>
-              <!-- Corner Finder 2 -->
-              <rect x="70" y="5" width="25" height="25" fill="#24104F" rx="3"/>
-              <rect x="75" y="10" width="15" height="15" fill="#FFFFFF" rx="1"/>
-              <rect x="78" y="13" width="9" height="9" fill="#24104F" rx="1"/>
-              <!-- Corner Finder 3 -->
-              <rect x="5" y="70" width="25" height="25" fill="#24104F" rx="3"/>
-              <rect x="10" y="75" width="15" height="15" fill="#FFFFFF" rx="1"/>
-              <rect x="13" y="78" width="9" height="9" fill="#24104F" rx="1"/>
-              <!-- Pattern dots -->
-              <rect x="35" y="10" width="6" height="6" fill="#6D28D9"/>
-              <rect x="45" y="10" width="6" height="6" fill="#24104F"/>
-              <rect x="55" y="10" width="6" height="6" fill="#6D28D9"/>
-              <rect x="35" y="20" width="6" height="6" fill="#24104F"/>
-              <rect x="50" y="20" width="6" height="6" fill="#24104F"/>
-              <rect x="40" y="35" width="20" height="20" fill="#6D28D9" rx="2"/>
-              <rect x="45" y="40" width="10" height="10" fill="#FFFFFF" rx="1"/>
-              <rect x="10" y="45" width="6" height="6" fill="#24104F"/>
-              <rect x="20" y="45" width="6" height="6" fill="#6D28D9"/>
-              <rect x="10" y="55" width="6" height="6" fill="#6D28D9"/>
-              <rect x="75" y="45" width="6" height="6" fill="#24104F"/>
-              <rect x="85" y="45" width="6" height="6" fill="#6D28D9"/>
-              <rect x="80" y="55" width="6" height="6" fill="#24104F"/>
-              <rect x="35" y="75" width="6" height="6" fill="#6D28D9"/>
-              <rect x="50" y="75" width="6" height="6" fill="#24104F"/>
-              <rect x="45" y="85" width="6" height="6" fill="#6D28D9"/>
-              <rect x="75" y="75" width="6" height="6" fill="#24104F"/>
-              <rect x="85" y="85" width="6" height="6" fill="#24104F"/>
-            </svg>
-            <span>Scan to open</span>
+
+        <!-- 2. Signature (መደበኛ) -->
+        <div class="pricing-card">
+          <div class="pricing-tier-name">መደበኛ (Signature)</div>
+          <h3>መደበኛ</h3>
+          <div class="pricing-price">11,500 <span>ብር (ETB)</span></div>
+          <p style="font-size:13px;color:var(--gray-600);">ለተሟላ የሰርግ ዝግጅት</p>
+          <ul class="pricing-features">
+            <li>✓ በከፊል የተዘጋጀ ዲዛይን</li>
+            <li>✓ ልዩ ዲዛይን ያለው ካርድ (JPG/PDF)</li>
+            <li>✓ 1 የአድራሻ ካርታ (Google Map)</li>
+            <li>✓ እስከ 2 ዝግጅቶች እና 2 ቋንቋዎች</li>
+            <li>✓ እስከ 15 ፎቶዎች (Gallery)</li>
+            <li>✓ የሙሽሮቹ ልዩ ሎጎ</li>
+            <li>✓ ሙሉ የጊዜ ሰሌዳ እና የፍቅር ታሪክ</li>
+            <li>✓ መደበኛ RSVP ከተጨማሪ እንግዳ ጋር</li>
+            <li>✓ የእንግዶች መልካም ምኞት መጻፊያ</li>
+            <li>✓ ፈጣን የRSVP ማሳወቂያ በቴሌግራም</li>
+            <li>✓ 6 ወራት የሚቆይበት ጊዜ</li>
+            <li>✓ 2 ዙሮች ማስተካከያ</li>
+          </ul>
+          <a href="https://t.me/digitalmetrya?text=መደበኛ%20ፓኬጅ%20(11,500%20ብር)%20ማዘዝ%20እፈልጋለሁ" target="_blank" class="btn-pricing">
+            መደበኛን ይዘዙ (11,500 ብር)
+          </a>
+        </div>
+
+        <!-- 3. Royal (ልዩ / ሮያል) - FEATURED / ተመራጭ -->
+        <div class="pricing-card featured">
+          <div class="featured-tag">⭐ ተመራጭ (Most Popular)</div>
+          <div class="pricing-tier-name">ልዩ / ሮያል (Royal)</div>
+          <h3>ልዩ (ሮያል)</h3>
+          <div class="pricing-price">16,500 <span>ብር (ETB)</span></div>
+          <p style="font-size:13px;color:rgba(255,255,255,0.75);">ውብ እና የተሟላ ልዩ ድግስ</p>
+          <ul class="pricing-features">
+            <li>✓ ልዩ ፕሪሚየም ዲዛይን</li>
+            <li>✓ በእንግዳው ስም የተዘጋጀ ካርድ</li>
+            <li>✓ 3 አድራሻዎች (ሰርግ + መልስ ካርታ)</li>
+            <li>✓ እስከ 3 ዝግጅቶች እና 2 ቋንቋዎች</li>
+            <li>✓ ያልተገደበ ፎቶዎች (Unlimited)</li>
+            <li>✓ የሙሽሮቹ ልዩ ሎጎ</li>
+            <li>✓ የሰርግ መዝሙር / የጀርባ ሙዚቃ</li>
+            <li>✓ ሙሉ የጊዜ ሰሌዳ እና የፍቅር ታሪክ</li>
+            <li>✓ ዘመናዊ RSVP ከግል ጥያቄዎች ጋር</li>
+            <li>✓ QR ኮድ በጥሪ ካርዱ ላይ</li>
+            <li>✓ የስጦታ ሀሳቦች ማካተቻ</li>
+            <li>✓ ፈጣን የRSVP ማሳወቂያ በቴሌግራም</li>
+            <li>✓ 9 ወራት የሚቆይበት ጊዜ</li>
+            <li>✓ 3 ዙሮች ማስተካከያ + ቅድሚያ ድጋፍ</li>
+          </ul>
+          <a href="https://t.me/digitalmetrya?text=ልዩ%20ሮያል%20ፓኬጅ%20(16,500%20ብር)%20ማዘዝ%20እፈልጋለሁ" target="_blank" class="btn-pricing">
+            ሮያልን ይዘዙ (16,500 ብር)
+          </a>
+        </div>
+
+        <!-- 4. Imperial (ንጉሣዊ) -->
+        <div class="pricing-card">
+          <div class="pricing-tier-name">ንጉሣዊ (Imperial)</div>
+          <h3>ንጉሣዊ</h3>
+          <div class="pricing-price">24,500 <span>ብር (ETB)</span></div>
+          <p style="font-size:13px;color:var(--gray-600);">ሙሉ በሙሉ VIP እና ያልተገደበ</p>
+          <ul class="pricing-features">
+            <li>✓ ሙሉ በሙሉ ልዩ ፕሪሚየም ዲዛይን</li>
+            <li>✓ የግል ካርድ + VIP QR ኮድ</li>
+            <li>✓ ያልተገደበ አድራሻዎች እና ዝግጅቶች</li>
+            <li>✓ 3+ ቋንቋዎች</li>
+            <li>✓ ያልተገደበ ፎቶዎች + Animated ሎጎ</li>
+            <li>✓ የመረጡት መዝሙር / ሙዚቃ</li>
+            <li>✓ በምስል የተደገፈ የጊዜ መስመር</li>
+            <li>✓ የእንግዶች ፎቶ ማጋሪያ (እንግዶች ፎቶ ይጭናሉ)</li>
+            <li>✓ የግል QR + በር ላይ ቀጥታ ምዝገባ</li>
+            <li>✓ የስጦታ ሀሳቦች + ቴሌብር / ባንክ</li>
+            <li>✓ ሙሉ የቴሌግራም ቦት</li>
+            <li>✓ የላቀ ዳሽቦርድ + የጠረጴዛ ምደባ</li>
+            <li>✓ 12 ወራት + የግል ድረ-ገጽ ስም (Domain)</li>
+            <li>✓ 5 ዙሮች ማስተካከያ + VIP ድጋፍ</li>
+          </ul>
+          <a href="https://t.me/digitalmetrya?text=ንጉሣዊ%20ፓኬጅ%20(24,500%20ብር)%20ማዘዝ%20እፈልጋለሁ" target="_blank" class="btn-pricing">
+            ንጉሣዊን ይዘዙ (24,500 ብር)
+          </a>
+        </div>
+      </div>
+
+      <!-- Add-ons Box -->
+      <div class="addons-box">
+        <h4>ተጨማሪ አማራጭ አገልግሎቶች (Add-on Services)</h4>
+        <div class="addons-grid">
+          <div class="addon-item">
+            <span>🌐 የግል ድረ-ገጽ ስም (Custom Domain)</span>
+            <span class="addon-price">+2,500 ብር</span>
           </div>
+          <div class="addon-item">
+            <span>⚡ አስቸኳይ ዝግጅት (24-Hour Express)</span>
+            <span class="addon-price">+3,000 ብር</span>
+          </div>
+          <div class="addon-item">
+            <span>🗣️ ተጨማሪ ቋንቋ (Extra Language)</span>
+            <span class="addon-price">+2,000 ብር</span>
+          </div>
+          <div class="addon-item">
+            <span>✏️ ተጨማሪ የማስተካከያ ዙር (Extra Revision)</span>
+            <span class="addon-price">+500 ብር</span>
+          </div>
+          <div class="addon-item">
+            <span>⏳ የድረ-ገጽ ጊዜ ማራዘሚያ (3 ወራት)</span>
+            <span class="addon-price">+1,000 ብር</span>
+          </div>
+        </div>
+
+        <div style="margin-top:20px;font-size:12.5px;color:var(--gray-600);line-height:1.6;border-top:1px solid var(--gray-200);padding-top:14px;">
+          <strong>ማወቅ ያለብዎት፦</strong> ቦታዎን ለማረጋገጥ 50% ቅድመ ክፍያ ይደረጋል፤ ቀሪው ክፍያ ድረ-ገጹ ከመለቀቁ በፊት ይፈጸማል። የትኛው ፓኬጅ እንደሚስማማዎት እርግጠኛ ካልሆኑ ነፃ ናሙና (Demo) ይጠይቁ፣ ለመምረጥ በደስታ እንረዳዎታለን!
         </div>
       </div>
     </div>
   </section>
 
   <!-- ============================================================
-       SECTION 5: HOW IT WORKS (#how)
+       CONTACT / CTA BAND
   ============================================================ -->
-  <section class="how-section" id="how">
+  <section class="cta-band">
     <div class="container">
-      <div class="section-header-center">
-        <div class="badge">Simple Process</div>
-        <h2 class="section-title">Create your invitation in 3 simple steps</h2>
-        <p class="section-desc">Fast, easy and hassle-free.</p>
+      <h2>ዛሬውኑ የሰርግዎን ዲጂታል ጥሪ ይዘዙ!</h2>
+      <p>
+        የመረጡትን ፓኬጅ ለማዘዝ ወይም ነፃ ናሙና (Demo) ለማየት በቴሌግራም ወይም በስልክ በቀላሉ ያግኙን።
+      </p>
+
+      <div class="cta-links-row">
+        <a href="https://t.me/digitalmetrya" target="_blank" rel="noopener" class="btn-tg-cta">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/></svg>
+          ቴሌግራም (@digitalmetrya)
+        </a>
+
+        <a href="tel:+251969212617" class="btn-call-cta">
+          📞 በስልክ ይደውሉ፡ 09 69 21 26 17
+        </a>
       </div>
 
-      <div class="steps-row">
-        <!-- Step 1 -->
-        <div class="step-card">
-          <div class="step-badge-num">1</div>
-          <h3 class="step-name">Choose a template</h3>
-          <p class="step-text">Browse our curated collection of wedding, graduation, and birthday designs and pick your favorite starting point.</p>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="step-card">
-          <div class="step-badge-num">2</div>
-          <h3 class="step-name">Customize</h3>
-          <p class="step-text">Add your details, schedule, venue map, and photos. We customize the colors, font, and language (English &amp; Amharic) to fit you.</p>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="step-card">
-          <div class="step-badge-num">3</div>
-          <h3 class="step-name">Share</h3>
-          <p class="step-text">Send it to guests via your custom short link, high-res QR code, or social media. Guests open it instantly on any phone with no apps required.</p>
-        </div>
+      <div style="font-size:14px;color:rgba(255,255,255,0.85);margin-top:10px;">
+        ✉️ Email: <strong>Digitalmetrya@gmail.com</strong> | 📍 አዲስ አበባ፣ ኢትዮጵያ
       </div>
 
-      <div style="text-align: center;">
-        <a href="#start" class="btn-main">
-          Get started now →
+      <!-- Social Links -->
+      <div class="social-links-row">
+        <a href="https://t.me/digitalmetrya" target="_blank" class="social-link-btn" title="Telegram" aria-label="Telegram">
+          ✈️
+        </a>
+        <a href="https://www.instagram.com/digitalmetrya/" target="_blank" class="social-link-btn" title="Instagram" aria-label="Instagram">
+          📸
+        </a>
+        <a href="https://www.facebook.com/digitalmetrya" target="_blank" class="social-link-btn" title="Facebook" aria-label="Facebook">
+          📘
+        </a>
+        <a href="https://www.tiktok.com/@digital.metrya" target="_blank" class="social-link-btn" title="TikTok" aria-label="TikTok">
+          🎵
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       SECTION 6: ORDER CTA SECTION (#start)
-  ============================================================ -->
-  <section class="order-cta-section" id="start">
-    <div class="container">
-      <div class="order-cta-inner">
-        <div class="badge" style="background:rgba(255,255,255,0.1);color:var(--gold-light);">Ready to celebrate?</div>
-        <h2>Order your invitation website today</h2>
-        <p>Quick, easy and fully customizable. Tell us about your event and we will design the rest. No payment required upfront — we confirm all details first.</p>
-
-        <div class="cta-button-group">
-          <a href="https://t.me/digitalmetrya" target="_blank" rel="noopener" class="btn-cta-telegram">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/></svg>
-            Order on Telegram (@digitalmetrya)
-          </a>
-          <a href="mailto:info@digitalmetrya.com?subject=New%20Invitation%20Inquiry" class="btn-cta-email">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            Email: info@digitalmetrya.com
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       FOOTER
-  ============================================================ -->
+  <!-- Footer -->
   <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand-col">
-          <div class="footer-logo">
-            <img src="/public/brand/logo-horizontal.png" alt="Digital Metrya" style="height: 42px; width: auto; object-fit: contain; filter: brightness(0) invert(1);" />
-          </div>
-          <p class="footer-tagline">
-            More than invitations. It's a moment, beautifully shared.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Quick links</h4>
-          <ul>
-            <li><a href="#welcome">About</a></li>
-            <li><a href="#templates">Templates</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#how">How it works</a></li>
-            <li><a href="/wedding">Tamirat &amp; Deborah Sample</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Support</h4>
-          <ul>
-            <li><a href="mailto:info@digitalmetrya.com">Help center</a></li>
-            <li><a href="https://t.me/digitalmetrya" target="_blank">Contact us</a></li>
-            <li><a href="#top">Privacy policy</a></li>
-            <li><a href="#top">Terms and conditions</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Contact</h4>
-          <ul>
-            <li><a href="mailto:info@digitalmetrya.com">info@digitalmetrya.com</a></li>
-            <li>Addis Ababa, Ethiopia</li>
-            <li><a href="https://t.me/digitalmetrya" target="_blank">@digitalmetrya</a></li>
-          </ul>
-        </div>
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <img src="/public/brand/logo-horizontal.png" alt="Digital Metrya" />
       </div>
-
-      <div class="footer-bottom">
-        <div>&copy; 2026 Digital Metrya. All rights reserved.</div>
-        <div class="footer-motto">Ideas &middot; Digital &middot; Memories</div>
+      <div>
+        <strong>Digital Metrya</strong> — Your Event. Our Digital Touch. <br/>
+        #DigitalMetrya • #YourEventYourWay • Ideas → Digital → Memories
+      </div>
+      <div style="color:rgba(255,255,255,0.4);font-size:12px;">
+        © 2026 Digital Metrya. All rights reserved. 📞 09 69 21 26 17 | Digitalmetrya@gmail.com
       </div>
     </div>
   </footer>
 
-  <!-- ============================================================
-       INTERACTIVE DEVICE PREVIEW MODAL
-  ============================================================ -->
-  <div id="deviceModal" style="display:none;position:fixed;inset:0;background:rgba(20,7,45,0.85);backdrop-filter:blur(8px);z-index:99999;align-items:center;justify-content:center;padding:16px;">
-    <div style="position:relative;display:flex;flex-direction:column;align-items:center;max-height:96vh;animation:modalZoom 0.25s ease-out;">
-      <!-- Toolbar -->
-      <div style="display:flex;align-items:center;justify-content:space-between;width:100%;max-width:390px;background:var(--navy-900);color:#fff;padding:12px 18px;border-radius:18px 18px 0 0;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,0.12);border-bottom:none;">
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22C55E;"></span>
-          <span id="modalDeviceTitle">Tamirat &amp; Deborah Wedding</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:12px;">
-          <a id="modalExternalLink" href="/wedding" target="_blank" style="color:var(--gold-light);font-size:12px;display:inline-flex;align-items:center;gap:3px;" title="Open in new window">
-            <span>Open Tab</span> ↗
-          </a>
-          <button onclick="closeDeviceModal()" style="color:#fff;font-size:20px;cursor:pointer;line-height:1;" aria-label="Close modal">✕</button>
-        </div>
-      </div>
-      <!-- Phone Frame -->
-      <div style="width:390px;height:720px;max-height:82vh;background:#000;border-radius:0 0 42px 42px;padding:10px 10px 18px;box-shadow:0 30px 80px rgba(0,0,0,0.6);border:2px solid #333;border-top:none;position:relative;">
-        <!-- Dynamic Island -->
-        <div style="width:115px;height:24px;background:#000;border-radius:20px;position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:10;"></div>
-        <iframe id="deviceIframe" src="/wedding" style="width:100%;height:100%;border-radius:32px;border:none;background:#fff;"></iframe>
-      </div>
-    </div>
-  </div>
-
-  <style>
-    @keyframes modalZoom {
-      from { transform: scale(0.92); opacity: 0; }
-      to { transform: scale(1); opacity: 1; }
-    }
-  </style>
-
-  <!-- ============================================================
-       SCRIPTS
-  ============================================================ -->
+  <!-- Scripts -->
   <script>
-    // Scroll progress bar
-    window.addEventListener('scroll', () => {
-      const el = document.getElementById('progress-indicator');
-      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      const scrolled = (winScroll / height) * 100;
-      el.style.width = scrolled + '%';
-    });
-
-    // Mobile nav drawer
     const menuToggle = document.getElementById('menuToggle');
     const mobileDrawer = document.getElementById('mobileDrawer');
     menuToggle.addEventListener('click', () => {
@@ -1943,105 +1701,6 @@
 
     function closeDrawer() {
       mobileDrawer.classList.remove('open');
-    }
-
-    // Template filter
-    function filterTemplates(category, btn) {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const cards = document.querySelectorAll('.template-card');
-      cards.forEach(card => {
-        if (category === 'all' || card.getAttribute('data-cat') === category) {
-          card.style.display = 'flex';
-        } else {
-          card.style.display = 'none';
-        }
-      });
-    }
-
-    // Mini Live Countdown on Hero Phone
-    (function initHeroCountdown() {
-      const weddingDate = new Date('2026-12-28T14:00:00+03:00').getTime();
-      function update() {
-        const now = Date.now();
-        const diff = weddingDate - now;
-        if (diff <= 0) return;
-
-        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-        const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-        const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-
-        const dEl = document.getElementById('hero-cd-days');
-        const hEl = document.getElementById('hero-cd-hours');
-        const mEl = document.getElementById('hero-cd-mins');
-
-        if (dEl) dEl.textContent = String(d).padStart(3, '0');
-        if (hEl) hEl.textContent = String(h).padStart(2, '0');
-        if (mEl) mEl.textContent = String(m).padStart(2, '0');
-      }
-      update();
-      setInterval(update, 60000);
-    })();
-
-    // Device preview modal functions
-    function openDeviceModal(url, title) {
-      document.getElementById('deviceIframe').src = url;
-      document.getElementById('modalDeviceTitle').textContent = title || 'Live Preview';
-      document.getElementById('modalExternalLink').href = url;
-      const modal = document.getElementById('deviceModal');
-      modal.style.display = 'flex';
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeDeviceModal() {
-      const modal = document.getElementById('deviceModal');
-      modal.style.display = 'none';
-      document.getElementById('deviceIframe').src = 'about:blank';
-      document.body.style.overflow = '';
-    }
-
-    // Close on click outside
-    document.getElementById('deviceModal').addEventListener('click', (e) => {
-      if (e.target.id === 'deviceModal') closeDeviceModal();
-    });
-
-    // Close on Escape key
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeDeviceModal();
-    });
-
-    // Language Toggle (English <-> Amharic)
-    let isAmharic = false;
-    const translations = {
-      en: {
-        heroH1: 'Turn special moments into <span>stunning invitation websites</span>',
-        heroSub: 'Beautiful, modern and interactive invitations for weddings, graduations, birthdays and every celebration in between. All in one link your guests will love.',
-        btnGetStarted: 'Get started now',
-        btnViewTemplates: 'View templates',
-        templatesTitle: 'One design for every celebration',
-        langBtn: 'EN | አማ'
-      },
-      am: {
-        heroH1: 'ልዩ ጊዜያትዎን ወደ <span>ማራኪ ዲጂታል የግብዣ ድረ-ገጾች</span> ይቀይሩ',
-        heroSub: 'ለሠርግ፣ ለምረቃ፣ ለልደት እና ለሌሎችም ዝግጅቶች ዘመናዊ እና ተወዳጅ የሆኑ ድረ-ገጾች። ሁሉም በአንድ አጭር ሊንክ ለእንግዶችዎ ይድረሱ።',
-        btnGetStarted: 'አሁኑኑ ይጀምሩ',
-        btnViewTemplates: 'አብነቶችን ይመልከቱ',
-        templatesTitle: 'ለእያንዳንዱ ድግስ ልዩ ዲዛይን',
-        langBtn: 'አማ | EN'
-      }
-    };
-
-    function toggleLanguage() {
-      isAmharic = !isAmharic;
-      const t = isAmharic ? translations.am : translations.en;
-      document.querySelector('.hero-h1').innerHTML = t.heroH1;
-      document.querySelector('.hero-subtitle').textContent = t.heroSub;
-      document.getElementById('langToggle').textContent = t.langBtn;
-      const mainBtn = document.querySelector('.hero-ctas .btn-main');
-      if (mainBtn) mainBtn.childNodes[0].textContent = t.btnGetStarted + ' ';
-      const tmplTitle = document.querySelector('#templates .section-title');
-      if (tmplTitle) tmplTitle.textContent = t.templatesTitle;
     }
   </script>
 </body>
