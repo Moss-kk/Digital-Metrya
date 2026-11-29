@@ -45,4 +45,21 @@ if (fs.existsSync(publicSamplesDir)) {
   console.log('✓ samples assets mirrored to /samples and /public/samples');
 }
 
+// 4. Mirror index.html and wedding/index.html into public/ as fallback for Vercel outputDirectory=public
+const publicDir = path.join(__dirname, 'public');
+const rootIndexHtml = path.join(__dirname, 'index.html');
+if (fs.existsSync(rootIndexHtml)) {
+  fs.copyFileSync(rootIndexHtml, path.join(publicDir, 'index.html'));
+  console.log('✓ public/index.html synchronized');
+}
+
+const publicWeddingDir = path.join(publicDir, 'wedding');
+if (fs.existsSync(weddingPreviewHtml)) {
+  if (!fs.existsSync(publicWeddingDir)) {
+    fs.mkdirSync(publicWeddingDir, { recursive: true });
+  }
+  fs.copyFileSync(weddingPreviewHtml, path.join(publicWeddingDir, 'index.html'));
+  console.log('✓ public/wedding/index.html synchronized');
+}
+
 console.log('✅ Static build complete! Ready for Vercel, Netlify, and local server.');
