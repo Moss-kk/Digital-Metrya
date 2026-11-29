@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="am">
 <head>
   <meta charset="UTF-8" />
@@ -13,12 +13,29 @@
   <meta property="og:url" content="https://digitalmetrya.com" />
   <link rel="icon" href="/brand/app-icon.png" type="image/png" />
 
-  <!-- Fonts: Poppins, Inter, Noto Sans Ethiopic -->
+  <!-- Fonts: Space Grotesk, Inter, IBM Plex Mono, Noto Sans Ethiopic -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <style>
+    @font-face {
+      font-family: 'Loga Comic';
+      src: url('/font/Loga_Comic_Regular_17223f2ad8.ttf') format('truetype');
+      font-weight: 100 500;
+      font-style: normal;
+      font-display: swap;
+      size-adjust: 122%;
+    }
+    @font-face {
+      font-family: 'Loga Comic';
+      src: url('/font/Loga_Comic_Bold_da3a84d4e3.ttf') format('truetype');
+      font-weight: 600 900;
+      font-style: normal;
+      font-display: swap;
+      size-adjust: 122%;
+    }
+
     :root {
       --purple-600: #6D28D9;
       --purple-700: #5B21B6;
@@ -35,12 +52,13 @@
       --text-main: #1E0E42;
       --text-muted: #524B64;
 
-      --font-head: 'Poppins', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-body: 'Inter', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-head: 'Space Grotesk', 'Loga Comic', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', 'Loga Comic', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-label: 'IBM Plex Mono', 'Loga Comic', 'Noto Sans Ethiopic', monospace;
 
-      --radius-sm: 10px;
-      --radius-md: 16px;
-      --radius-lg: 24px;
+      --radius-sm: 3px;
+      --radius-md: 6px;
+      --radius-lg: 10px;
       --radius-full: 999px;
 
       --shadow-sm: 0 1px 3px rgba(30, 14, 66, 0.04), 0 4px 14px rgba(30, 14, 66, 0.04);
@@ -61,6 +79,7 @@
 
     body {
       font-family: var(--font-body);
+      font-size: 16px;
       color: var(--text-main);
       background-color: var(--white);
       line-height: 1.65;
@@ -95,6 +114,7 @@
       font-family: var(--font-head);
       color: var(--navy-900);
       letter-spacing: -0.015em;
+      font-weight: 600;
     }
 
     /* ============================================================
@@ -121,13 +141,23 @@
     .brand-logo {
       display: flex;
       align-items: center;
+      gap: 10px;
       flex-shrink: 0;
     }
 
     .brand-logo img {
-      height: 44px;
-      width: auto;
-      object-fit: contain;
+      height: 40px;
+      width: 40px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .brand-name {
+      font-family: var(--font-head);
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy-900);
+      letter-spacing: -0.02em;
     }
 
     .nav-menu {
@@ -283,8 +313,9 @@
     }
 
     .hero-h1 {
-      font-size: clamp(28px, 3.8vw, 44px);
-      font-weight: 800;
+      font-family: var(--font-head);
+      font-size: clamp(1.85rem, 3.8vw, 3.5rem);
+      font-weight: 600;
       line-height: 1.28;
       color: var(--navy-900);
       margin-bottom: 24px;
@@ -314,8 +345,9 @@
       gap: 9px;
       background: var(--purple-600);
       color: var(--white);
-      padding: 14px 26px;
-      border-radius: var(--radius-full);
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
       font-size: 15px;
       font-weight: 700;
       box-shadow: 0 8px 24px rgba(109, 40, 217, 0.25);
@@ -384,8 +416,9 @@
     .phone-screen-img img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: top center;
+      object-fit: contain;
+      object-position: center;
+      background: #0F0D18;
       display: block;
     }
 
@@ -436,39 +469,51 @@
       z-index: 2;
     }
 
-    @media (max-width: 560px) {
-      .mobiles-stage {
-        width: 340px;
-        height: 295px;
+    @media (max-width: 768px) {
+      .mobiles-stage-wrapper {
+        overflow: hidden;
+        padding: 4px 0;
       }
-      .phone-left {
-        width: 124px;
-        height: 252px;
-        left: 6px;
-        bottom: 10px;
-        border-radius: 22px;
-        padding: 6px;
+      .mobiles-stage {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        width: 100%;
+        height: auto;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        padding: 12px 24px 18px;
+        scrollbar-width: none;
+      }
+      .mobiles-stage::-webkit-scrollbar {
+        display: none;
+      }
+      .mockup-phone {
+        position: relative;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        transform: none !important;
+        flex: 0 0 210px;
+        width: 210px;
+        height: 430px;
+        border-radius: 28px;
+        padding: 8px;
+        scroll-snap-align: center;
       }
       .phone-center {
-        width: 138px;
-        height: 280px;
-        border-radius: 24px;
-        padding: 6px;
-      }
-      .phone-right {
-        width: 124px;
-        height: 252px;
-        right: 6px;
-        bottom: 10px;
-        border-radius: 22px;
-        padding: 6px;
+        flex: 0 0 220px;
+        width: 220px;
+        height: 450px;
       }
       .phone-screen-img {
-        border-radius: 17px;
+        border-radius: 20px;
       }
       .phone-pill-label {
-        font-size: 9px;
-        padding: 3px 8px;
+        font-size: 10px;
+        padding: 4px 10px;
       }
     }
 
@@ -491,20 +536,22 @@
 
     .section-kicker {
       display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--purple-600);
       background: var(--lavender-100);
       padding: 5px 14px;
-      border-radius: var(--radius-full);
+      border-radius: var(--radius-sm);
       margin-bottom: 12px;
     }
 
     .section-title {
-      font-size: clamp(24px, 3.2vw, 34px);
-      font-weight: 800;
+      font-family: var(--font-head);
+      font-size: clamp(1.5rem, 3.2vw, 2rem);
+      font-weight: 600;
       margin-bottom: 10px;
     }
 
@@ -680,26 +727,53 @@
     }
 
     /* ============================================================
-       PREVIOUS WORK SAMPLES
+       PREVIOUS WORK SAMPLES — Robotics Lab card system
     ============================================================ */
     .samples-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 24px;
+    }
+
+    @media (max-width: 768px) {
+      .samples-grid {
+        display: flex;
+        flex-direction: row;
+        gap: 16px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        padding: 4px 4px 16px;
+        scrollbar-width: none;
+      }
+      .samples-grid::-webkit-scrollbar {
+        display: none;
+      }
+      .sample-card {
+        flex: 0 0 80%;
+        max-width: 310px;
+        scroll-snap-align: center;
+      }
     }
 
     .sample-card {
       background: var(--white);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
+      border-radius: var(--radius-lg);
       overflow: hidden;
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+    }
+
+    .sample-card:hover {
+      box-shadow: var(--shadow-card);
+      transform: translateY(-3px);
     }
 
     .sample-thumb {
-      height: 300px;
+      aspect-ratio: 9 / 16;
       background: #14121D;
       position: relative;
       overflow: hidden;
@@ -708,8 +782,9 @@
     .sample-thumb img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: top center;
+      object-fit: contain;
+      object-position: center;
+      background: #14121D;
       display: block;
     }
 
@@ -719,29 +794,36 @@
       left: 12px;
       background: rgba(30, 14, 66, 0.86);
       color: var(--gold-light);
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: var(--radius-full);
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: var(--radius-sm);
     }
 
     .sample-body {
-      padding: 22px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       flex-grow: 1;
     }
 
     .sample-body h3 {
-      font-size: 18px;
-      font-weight: 800;
+      font-family: var(--font-head);
+      font-size: 1.15rem;
+      font-weight: 600;
       margin-bottom: 6px;
+      letter-spacing: -0.01em;
     }
 
     .sample-body p {
-      font-size: 13.5px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      line-height: 1.55;
       color: var(--text-muted);
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
 
     .btn-sample {
@@ -749,20 +831,30 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      background: var(--lavender-50);
-      color: var(--purple-600);
-      padding: 10px 16px;
-      border-radius: var(--radius-full);
-      font-size: 13.5px;
+      gap: 8px;
+      background: var(--purple-600);
+      color: var(--white);
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
       font-weight: 700;
-      border: 1px solid rgba(109, 40, 217, 0.16);
-      transition: all 0.2s ease;
+      border: none;
+      transition: background 0.2s ease;
     }
 
     .btn-sample:hover {
-      background: var(--purple-600);
+      background: var(--navy-900);
       color: var(--white);
+    }
+
+    @media (max-width: 680px) {
+      .samples-grid {
+        grid-template-columns: 1fr;
+        max-width: 380px;
+        margin-left: auto;
+        margin-right: auto;
+      }
     }
 
     /* ============================================================
@@ -1071,9 +1163,182 @@
       gap: 14px;
     }
 
+    /* ============================================================
+       ENQUIRY FORM ("Let's talk about your event" -> Send Enquiry)
+    ============================================================ */
+    .enquiry-section {
+      padding: 72px 0;
+      background: var(--lavender-50);
+      border-top: 1px solid var(--border);
+    }
+
+    .enquiry-card {
+      max-width: 520px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .enquiry-card h2 {
+      font-size: clamp(22px, 3vw, 26px);
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 22px;
+    }
+
+    .enquiry-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .enquiry-input,
+    .enquiry-select,
+    .enquiry-textarea {
+      width: 100%;
+      border: 1.5px solid rgba(30, 14, 66, 0.14);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      color: var(--navy-900);
+      background: var(--white);
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .enquiry-input:focus,
+    .enquiry-select:focus,
+    .enquiry-textarea:focus {
+      border-color: var(--purple-600);
+      box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.12);
+    }
+
+    .enquiry-textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .enquiry-checks {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 16px;
+      padding: 4px 0;
+    }
+
+    .enquiry-check {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .enquiry-check input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--purple-600);
+      cursor: pointer;
+    }
+
+    .enquiry-file-wrap {
+      position: relative;
+    }
+
+    .enquiry-file-input {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .enquiry-file-display {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1.5px solid rgba(30, 14, 66, 0.14);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: var(--text-muted);
+      background: var(--white);
+    }
+
+    .btn-enquiry {
+      width: 100%;
+      background: var(--purple-600);
+      color: var(--white);
+      padding: 14px 24px;
+      border-radius: var(--radius-full);
+      font-family: var(--font-head);
+      font-size: 15.5px;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(109, 40, 217, 0.25);
+      transition: background 0.2s ease, transform 0.15s ease;
+      margin-top: 4px;
+    }
+
+    .btn-enquiry:hover {
+      background: var(--navy-900);
+    }
+
+    .btn-enquiry:disabled {
+      opacity: 0.7;
+      cursor: wait;
+    }
+
+    .enquiry-status {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .enquiry-status.success {
+      display: block;
+      background: #ECFDF5;
+      color: #065F46;
+      border: 1px solid #A7F3D0;
+    }
+
+    .enquiry-status.error {
+      display: block;
+      background: #FEF2F2;
+      color: #991B1B;
+      border: 1px solid #FECACA;
+    }
+
+    .footer-logo {
+      display: inline-flex;
+      align-items: center;
+    }
+
     .footer-logo img {
-      height: 36px;
-      filter: brightness(0) invert(1);
+      height: 52px;
+      width: 52px;
+      border-radius: 14px;
+      object-fit: cover;
+      display: block;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .footer-verse {
+      max-width: 560px;
+      font-size: 12px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.52);
+      font-style: italic;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
     }
   </style>
 </head>
@@ -1084,7 +1349,8 @@
     <div class="container">
       <div class="header-inner">
         <a href="#top" class="brand-logo" aria-label="Digital Metrya">
-          <img src="/brand/logo-horizontal.png" alt="Digital Metrya" />
+          <img src="/brand/logo-mark.jpg" alt="Digital Metrya" />
+          <span class="brand-name">Digital Metrya</span>
         </a>
 
         <nav class="nav-menu" aria-label="Main Navigation">
@@ -1093,6 +1359,7 @@
           <a href="#comparison" class="nav-link" data-i18n="nav_compare">ወረቀት vs ዲጂታል</a>
           <a href="#samples" class="nav-link" data-i18n="nav_samples">ናሙናዎች</a>
           <a href="#pricing" class="nav-link" data-i18n="nav_pricing">ዋጋዎች</a>
+          <a href="#enquiry" class="nav-link" data-i18n="nav_enquiry">ጥያቄ ይላኩ</a>
         </nav>
 
         <div class="header-actions">
@@ -1121,6 +1388,7 @@
     <a href="#comparison" onclick="closeDrawer()" data-i18n="nav_compare">ወረቀት vs ዲጂታል</a>
     <a href="#samples" onclick="closeDrawer()" data-i18n="nav_samples">ናሙናዎች</a>
     <a href="#pricing" onclick="closeDrawer()" data-i18n="nav_pricing">ዋጋዎች</a>
+    <a href="#enquiry" onclick="closeDrawer()" data-i18n="nav_enquiry">ጥያቄ ይላኩ</a>
     <a href="tel:+251969212617" class="btn-primary" style="margin-top:6px;">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
       <span>09 69 21 26 17</span>
@@ -1154,26 +1422,26 @@
         <!-- Right: 3 Static Overlapping Mobiles with Real Live Screenshots -->
         <div class="mobiles-stage-wrapper">
           <div class="mobiles-stage">
-            <!-- Left Mobile: Yigebahal Album Card Generator -->
-            <a href="https://yigebahal-album.digitalmetrya.com/" target="_blank" rel="noopener" class="mockup-phone phone-left" title="Yigebahal Album Invitation">
+            <!-- Left Mobile: Tamirat & Deborah Wedding -->
+            <a href="https://tamirat-and-deborah.digitalmetrya.com/" target="_blank" rel="noopener" class="mockup-phone phone-left" title="Tamirat & Deborah Wedding">
               <div class="phone-screen-img">
-                <img src="/samples/demo-yigebahal-album.png" alt="Yigebahal Album Invitation" />
-                <span class="phone-pill-label" data-i18n="phone_album_card">የአልበም ጥሪ ካርድ</span>
+                <img src="/samples/demo-tamirat-deborah.jpg" alt="Tamirat & Deborah Wedding" decoding="async" fetchpriority="high" />
+                <span class="phone-pill-label" data-i18n="phone_wedding">የሰርግ ጥሪ</span>
               </div>
             </a>
 
-            <!-- Center Mobile: Tamirat & Deborah Wedding -->
-            <a href="https://tamirat-and-deborah.digitalmetrya.com/" target="_blank" rel="noopener" class="mockup-phone phone-center" title="Tamirat & Deborah Wedding">
+            <!-- Center Mobile: AASTU ECSF Yigebahal Album Card Generator -->
+            <a href="https://yigebahal-album.digitalmetrya.com/" target="_blank" rel="noopener" class="mockup-phone phone-center" title="AASTU ECSF Yigebahal Album Invitation">
               <div class="phone-screen-img">
-                <img src="/samples/demo-tamirat-deborah.png" alt="Tamirat & Deborah Wedding" />
-                <span class="phone-pill-label" data-i18n="phone_wedding">የሰርግ ጥሪ</span>
+                <img src="/samples/demo-yigebahal-album.jpg" alt="AASTU ECSF Yigebahal Album Invitation" decoding="async" fetchpriority="high" />
+                <span class="phone-pill-label" data-i18n="phone_album_card">AASTU ECSF · ይገባሃል</span>
               </div>
             </a>
 
             <!-- Right Mobile: Hiliwe Album Reveal -->
             <a href="https://album-invit.vercel.app/" target="_blank" rel="noopener" class="mockup-phone phone-right" title="Hiliwe Album Official Invite">
               <div class="phone-screen-img">
-                <img src="/samples/demo-album-invit.png" alt="Hiliwe Album Official Invite" />
+                <img src="/samples/demo-album-invit.jpg" alt="Hiliwe Album Official Invite" decoding="async" fetchpriority="high" />
                 <span class="phone-pill-label" data-i18n="phone_album_reveal">የመዝሙር ምርቃት</span>
               </div>
             </a>
@@ -1212,7 +1480,7 @@
         </div>
 
         <div class="about-visual">
-          <img src="/samples/digital-metrya-couple.jpg" alt="ዲጂታል መጥርያ — Digital Metrya" />
+          <img src="/samples/digital-metrya-couple.jpg" alt="ዲጂታል መጥርያ — Digital Metrya" loading="lazy" decoding="async" />
         </div>
       </div>
     </div>
@@ -1319,7 +1587,7 @@
         <div class="sample-card">
           <div class="sample-thumb">
             <span class="sample-tag" data-i18n="tag_wedding">የሰርግ ጥሪ</span>
-            <img src="/samples/demo-tamirat-deborah.png" alt="Tamirat & Deborah Wedding" />
+            <img src="/samples/demo-tamirat-deborah.jpg" alt="Tamirat & Deborah Wedding" loading="lazy" decoding="async" />
           </div>
           <div class="sample-body">
             <h3>Tamirat &amp; Deborah</h3>
@@ -1334,7 +1602,7 @@
         <div class="sample-card">
           <div class="sample-thumb">
             <span class="sample-tag" data-i18n="tag_album_card">የጥሪ ካርድ ጀነሬተር</span>
-            <img src="/samples/demo-yigebahal-album.png" alt="Yigebahal Album Invitation" />
+            <img src="/samples/demo-yigebahal-album.jpg" alt="Yigebahal Album Invitation" loading="lazy" decoding="async" />
           </div>
           <div class="sample-body">
             <h3>Yigebahal Album Invite</h3>
@@ -1349,7 +1617,7 @@
         <div class="sample-card">
           <div class="sample-thumb">
             <span class="sample-tag" data-i18n="tag_album_reveal">የአልበም ምርቃት</span>
-            <img src="/samples/demo-album-invit.png" alt="Hiliwe Album Official Invite" />
+            <img src="/samples/demo-album-invit.jpg" alt="Hiliwe Album Official Invite" loading="lazy" decoding="async" />
           </div>
           <div class="sample-body">
             <h3>Hiliwe Official Release</h3>
@@ -1517,6 +1785,51 @@
   </section>
 
   <!-- ============================================================
+       ENQUIRY FORM ("Let's talk about your event" -> Send Enquiry)
+  ============================================================ -->
+  <section class="enquiry-section" id="enquiry">
+    <div class="container">
+      <div class="enquiry-card">
+        <h2 data-i18n="enq_title">ስለ ዝግጅትዎ እንነጋገር</h2>
+        <form class="enquiry-form" id="enquiryForm" onsubmit="handleEnquiry(event)">
+          <input type="text" name="name" class="enquiry-input" placeholder="ስምዎ / Name" data-i18n-placeholder="enq_name" required />
+          <input type="email" name="email" class="enquiry-input" placeholder="ኢሜይል / Email" data-i18n-placeholder="enq_email" required />
+          <input type="tel" name="phone" class="enquiry-input" placeholder="ስልክ / Phone" data-i18n-placeholder="enq_phone" required />
+
+          <select name="event_type" class="enquiry-select" aria-label="Select event">
+            <option value="" data-i18n="enq_select">ዝግጅት ይምረጡ (Select event)</option>
+            <option value="Wedding" data-i18n="occ_wedding">ሰርግ</option>
+            <option value="Graduation" data-i18n="occ_grad">ምርቃት</option>
+            <option value="Birthday" data-i18n="occ_bday">ልደት</option>
+            <option value="Album Launch" data-i18n="occ_album">የአልበም ምርቃት</option>
+            <option value="Book Release" data-i18n="occ_book">የመጽሐፍ ምርቃት</option>
+            <option value="Other Event" data-i18n="enq_other">ሌላ ዝግጅት</option>
+          </select>
+
+          <div class="enquiry-checks">
+            <label class="enquiry-check"><input type="checkbox" name="categories" value="Wedding" /> <span data-i18n="occ_wedding">ሰርግ</span></label>
+            <label class="enquiry-check"><input type="checkbox" name="categories" value="Graduation" /> <span data-i18n="occ_grad">ምርቃት</span></label>
+            <label class="enquiry-check"><input type="checkbox" name="categories" value="Birthday" /> <span data-i18n="occ_bday">ልደት</span></label>
+            <label class="enquiry-check"><input type="checkbox" name="categories" value="Other event" /> <span data-i18n="enq_other">ሌላ ዝግጅት</span></label>
+          </div>
+
+          <div class="enquiry-file-wrap">
+            <input type="file" name="attachment" id="enquiryFile" class="enquiry-file-input" accept="image/*,.pdf" onchange="updateFileLabel(this)" />
+            <div class="enquiry-file-display">
+              <span id="enquiryFileLabel" data-i18n="enq_file">ፋይል ይምረጡ — ምንም ፋይል አልተመረጠም</span>
+            </div>
+          </div>
+
+          <textarea name="message" class="enquiry-textarea" placeholder="ስለ ዝግጅትዎ አጭር መግለጫ / Brief description of your event" data-i18n-placeholder="enq_desc" required></textarea>
+
+          <button type="submit" class="btn-enquiry" id="enquirySubmitBtn" data-i18n="enq_btn">ጥያቄ ይላኩ (Send Enquiry)</button>
+          <div class="enquiry-status" id="enquiryStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
        CONTACT CTA & REAL SOCIAL ICONS
   ============================================================ -->
   <section class="cta-band">
@@ -1568,10 +1881,11 @@
   <footer>
     <div class="container footer-inner">
       <div class="footer-logo">
-        <img src="/brand/logo-horizontal.png" alt="Digital Metrya" />
+        <img src="/brand/logo-mark.jpg" alt="Digital Metrya" decoding="async" />
       </div>
       <div>Digital Metrya — ዲጂታል መጥርያ · 09 69 21 26 17</div>
       <div style="opacity:0.5;font-size:12px;">© 2026 Digital Metrya. All rights reserved.</div>
+      <div class="footer-verse" data-i18n="footer_verse">«በእርሱ የሚያምን ሁሉ የዘላለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወዶአልና።» — ዮሐንስ 3:16</div>
     </div>
   </footer>
 
@@ -1617,10 +1931,11 @@
         nav_compare: 'ወረቀት vs ዲጂታል',
         nav_samples: 'ናሙናዎች',
         nav_pricing: 'ዋጋዎች',
+        nav_enquiry: 'ጥያቄ ይላኩ',
         hero_h1: 'ለሰርግዎ፣ ለምርቃትዎ፣ ለልደትዎ ወይም ለማንኛውም ልዩ ድግስዎ <span>እንግዶችዎን በዘመናዊ እና በተዋበ ዲጂታል መንገድ ይጥሩ!</span>',
         hero_cta_call: 'በስልክ ይዘዙ · 09 69 21 26 17',
         hero_cta_samples: 'ናሙናዎችን ይመልከቱ',
-        phone_album_card: 'የአልበም ጥሪ ካርድ',
+        phone_album_card: 'AASTU ECSF · ይገባሃል',
         phone_wedding: 'የሰርግ ጥሪ',
         phone_album_reveal: 'የመዝሙር ምርቃት',
         about_kicker: 'ስለ እኛ',
@@ -1716,7 +2031,17 @@
         ad_ext: 'የጊዜ ማራዘሚያ (3 ወራት)',
         cta_title: 'ዛሬውኑ ይደውሉልን!',
         cta_desc: 'ዲጂታል መጥርያዎን ለማዘዝ በስልክ ያግኙን፤ አዳዲስ ስራዎቻችንን ለማየት የቴሌግራም ቻናላችንን ይቀላቀሉ።',
-        cta_tg_channel: 'የቴሌግራም ቻናል (@digitalmetrya)'
+        cta_tg_channel: 'የቴሌግራም ቻናል (@digitalmetrya)',
+        enq_title: 'ስለ ዝግጅትዎ እንነጋገር',
+        enq_name: 'ስምዎ / Name',
+        enq_email: 'ኢሜይል / Email',
+        enq_phone: 'ስልክ / Phone',
+        enq_select: 'ዝግጅት ይምረጡ (Select event)',
+        enq_other: 'ሌላ ዝግጅት',
+        enq_file: 'ፋይል ይምረጡ — ምንም ፋይል አልተመረጠም',
+        enq_desc: 'ስለ ዝግጅትዎ አጭር መግለጫ / Brief description of your event',
+        enq_btn: 'ጥያቄ ይላኩ (Send Enquiry)',
+        footer_verse: '«በእርሱ የሚያምን ሁሉ የዘላለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወዶአልና።» — ዮሐንስ 3:16'
       },
       en: {
         nav_about: 'About',
@@ -1724,10 +2049,11 @@
         nav_compare: 'Paper vs Digital',
         nav_samples: 'Samples',
         nav_pricing: 'Pricing',
+        nav_enquiry: 'Send Enquiry',
         hero_h1: 'Invite your guests to your wedding, graduation, birthday, or special celebration <span>in a modern and elegant digital way!</span>',
         hero_cta_call: 'Call to Order · 09 69 21 26 17',
         hero_cta_samples: 'View Samples',
-        phone_album_card: 'Album Card Generator',
+        phone_album_card: 'AASTU ECSF · Yigebahal',
         phone_wedding: 'Wedding Invite',
         phone_album_reveal: 'Album Release',
         about_kicker: 'About Us',
@@ -1823,7 +2149,17 @@
         ad_ext: '3-Month Hosting Extension',
         cta_title: 'Call Us Today!',
         cta_desc: 'Call us directly to order your digital invitation, or join our Telegram channel to see our latest work.',
-        cta_tg_channel: 'Telegram Channel (@digitalmetrya)'
+        cta_tg_channel: 'Telegram Channel (@digitalmetrya)',
+        enq_title: 'Let’s talk about your event',
+        enq_name: 'Name',
+        enq_email: 'Email',
+        enq_phone: 'Phone',
+        enq_select: 'Select event',
+        enq_other: 'Other event',
+        enq_file: 'Choose files — no file chosen',
+        enq_desc: 'Brief description of your event',
+        enq_btn: 'Send Enquiry',
+        footer_verse: '“For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.” — John 3:16'
       }
     };
 
@@ -1843,7 +2179,81 @@
         const key = el.getAttribute('data-i18n-html');
         if (dict[key]) el.innerHTML = dict[key];
       });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key]) el.placeholder = dict[key];
+      });
     }
+
+    function updateFileLabel(input) {
+      const label = document.getElementById('enquiryFileLabel');
+      if (input.files && input.files.length > 0) {
+        label.textContent = input.files[0].name;
+      } else {
+        label.textContent = i18n[currentLang].enq_file;
+      }
+    }
+
+    async function handleEnquiry(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = document.getElementById('enquirySubmitBtn');
+      const statusEl = document.getElementById('enquiryStatus');
+      const formData = new FormData(form);
+
+      const selectedCats = Array.from(form.querySelectorAll('input[name="categories"]:checked')).map(c => c.value);
+      formData.append('_subject', 'New Digital Metrya Event Enquiry');
+      formData.append('_template', 'table');
+      if (selectedCats.length) {
+        formData.set('categories', selectedCats.join(', '));
+      }
+
+      btn.disabled = true;
+      btn.textContent = currentLang === 'am' ? 'በመላክ ላይ...' : 'Sending...';
+      statusEl.className = 'enquiry-status';
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/Digitalmetrya@gmail.com', {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: formData
+        });
+        if (!res.ok) throw new Error('Request failed');
+        statusEl.className = 'enquiry-status success';
+        statusEl.textContent = currentLang === 'am'
+          ? 'ጥያቄዎ በተሳካ ሁኔታ ወደ Digitalmetrya@gmail.com ተልኳል! በቅርቡ እናገኝዎታለን።'
+          : 'Your enquiry has been sent to Digitalmetrya@gmail.com! We will get back to you shortly.';
+        form.reset();
+        updateFileLabel(document.getElementById('enquiryFile'));
+      } catch (err) {
+        const name = formData.get('name') || '';
+        const email = formData.get('email') || '';
+        const phone = formData.get('phone') || '';
+        const eventType = formData.get('event_type') || selectedCats.join(', ');
+        const msg = formData.get('message') || '';
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nEvent: ${eventType}\n\n${msg}`);
+        window.location.href = `mailto:Digitalmetrya@gmail.com?subject=${encodeURIComponent('New Digital Metrya Enquiry')}&body=${body}`;
+        statusEl.className = 'enquiry-status success';
+        statusEl.textContent = currentLang === 'am'
+          ? 'የኢሜይል መተግበሪያዎ ተከፍቷል — መልዕክቱን ወደ Digitalmetrya@gmail.com ይላኩ።'
+          : 'Opened your email client to send your enquiry to Digitalmetrya@gmail.com.';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = i18n[currentLang].enq_btn;
+      }
+    }
+
+    // Center the mobile side-scroll stage on AASTU ECSF Yigebahal
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.innerWidth <= 768) {
+        const stage = document.querySelector('.mobiles-stage');
+        const centerPhone = document.querySelector('.phone-center');
+        if (stage && centerPhone) {
+          stage.scrollLeft = centerPhone.offsetLeft - (stage.clientWidth - centerPhone.clientWidth) / 2;
+        }
+      }
+    });
   </script>
 </body>
 </html>

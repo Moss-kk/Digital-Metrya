@@ -48,8 +48,8 @@ const server = http.createServer((req, res) => {
   }
 
   if (!fs.existsSync(filePath)) {
-    res.writeHead(404, { 'Content-Type': 'text/html' });
-    res.end(`<h1>404 — Not found</h1><p><a href="/">← Home</a></p>`);
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+    res.end(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>404 \u2014 Digital Metrya</title></head><body style="font-family:sans-serif;text-align:center;padding:60px"><h1>404 \u2014 Not found</h1><p><a href="/">\u2190 Home</a></p></body></html>`);
     return;
   }
 
