@@ -11,6 +11,7 @@
   <meta property="og:description" content="ለሰርግዎ፣ ለምርቃትዎ፣ ለልደትዎ ወይም ለማንኛውም ልዩ ድግስዎ እንግዶችዎን በዘመናዊ እና በተዋበ ዲጂታል መንገድ ይጥሩ! 📞 09 69 21 26 17" />
   <meta property="og:image" content="/brand/logo.png" />
   <meta property="og:url" content="https://digitalmetrya.com" />
+  <link rel="canonical" href="https://digitalmetrya.com/" />
   <link rel="icon" href="/brand/app-icon.png" type="image/png" />
 
   <!-- Fonts: Space Grotesk, Inter, IBM Plex Mono, Noto Sans Ethiopic -->
@@ -470,50 +471,38 @@
     }
 
     @media (max-width: 768px) {
-      .mobiles-stage-wrapper {
-        overflow: hidden;
-        padding: 4px 0;
-      }
       .mobiles-stage {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        gap: 16px;
-        width: 100%;
-        height: auto;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        -webkit-overflow-scrolling: touch;
-        padding: 12px 24px 18px;
-        scrollbar-width: none;
+        width: 340px;
+        height: 295px;
       }
-      .mobiles-stage::-webkit-scrollbar {
-        display: none;
-      }
-      .mockup-phone {
-        position: relative;
-        left: auto;
-        right: auto;
-        bottom: auto;
-        transform: none !important;
-        flex: 0 0 210px;
-        width: 210px;
-        height: 430px;
-        border-radius: 28px;
-        padding: 8px;
-        scroll-snap-align: center;
+      .phone-left {
+        width: 124px;
+        height: 252px;
+        left: 6px;
+        bottom: 10px;
+        border-radius: 22px;
+        padding: 6px;
       }
       .phone-center {
-        flex: 0 0 220px;
-        width: 220px;
-        height: 450px;
+        width: 138px;
+        height: 280px;
+        border-radius: 24px;
+        padding: 6px;
+      }
+      .phone-right {
+        width: 124px;
+        height: 252px;
+        right: 6px;
+        bottom: 10px;
+        border-radius: 22px;
+        padding: 6px;
       }
       .phone-screen-img {
-        border-radius: 20px;
+        border-radius: 17px;
       }
       .phone-pill-label {
-        font-size: 10px;
-        padding: 4px 10px;
+        font-size: 9px;
+        padding: 3px 8px;
       }
     }
 
@@ -1438,11 +1427,11 @@
               </div>
             </a>
 
-            <!-- Right Mobile: Hiliwe Album Reveal -->
-            <a href="https://album-invit.vercel.app/" target="_blank" rel="noopener" class="mockup-phone phone-right" title="Hiliwe Album Official Invite">
+            <!-- Right Mobile: Habesha Graduation Invitation -->
+            <a href="https://album-invit.vercel.app/" target="_blank" rel="noopener" class="mockup-phone phone-right" title="Habesha Graduation Invitation">
               <div class="phone-screen-img">
-                <img src="/samples/demo-album-invit.jpg" alt="Hiliwe Album Official Invite" decoding="async" fetchpriority="high" />
-                <span class="phone-pill-label" data-i18n="phone_album_reveal">የመዝሙር ምርቃት</span>
+                <img src="/samples/demo-album-invit.jpg" alt="Habesha Graduation Invitation" decoding="async" fetchpriority="high" />
+                <span class="phone-pill-label" data-i18n="phone_album_reveal">የምረቃ ግብዣ</span>
               </div>
             </a>
           </div>
@@ -1616,12 +1605,12 @@
         <!-- Sample 3 -->
         <div class="sample-card">
           <div class="sample-thumb">
-            <span class="sample-tag" data-i18n="tag_album_reveal">የአልበም ምርቃት</span>
-            <img src="/samples/demo-album-invit.jpg" alt="Hiliwe Album Official Invite" loading="lazy" decoding="async" />
+            <span class="sample-tag" data-i18n="tag_album_reveal">የምረቃ ግብዣ</span>
+            <img src="/samples/demo-album-invit.jpg" alt="Habesha Graduation Invitation" loading="lazy" decoding="async" />
           </div>
           <div class="sample-body">
-            <h3>Hiliwe Official Release</h3>
-            <p data-i18n="smp3_desc">የክብር እንግዳ ፖስታ መክፈቻ አኒሜሽን ያለው ልዩ የአልበም ምርቃት ጥሪ።</p>
+            <h3 data-i18n="smp3_title">Habesha Graduation Invite</h3>
+            <p data-i18n="smp3_desc">ባህላዊ የሐበሻ ዲዛይን ያለው ዘመናዊ የምርቃት ዲጂታል ጥሪ ድረ-ገጽ።</p>
             <a href="https://album-invit.vercel.app/" target="_blank" rel="noopener" class="btn-sample" data-i18n="btn_visit_live">
               በቀጥታ ይጎብኙ →
             </a>
@@ -1937,7 +1926,7 @@
         hero_cta_samples: 'ናሙናዎችን ይመልከቱ',
         phone_album_card: 'AASTU ECSF · ይገባሃል',
         phone_wedding: 'የሰርግ ጥሪ',
-        phone_album_reveal: 'የመዝሙር ምርቃት',
+        phone_album_reveal: 'የምረቃ ግብዣ',
         about_kicker: 'ስለ እኛ',
         about_title: 'ዲጂታል መጥርያ ምንድን ነው?',
         about_p1: 'ዲጂታል መጥርያ (Digital Metrya) ለሰርግ፣ ለምርቃት፣ ለልደት፣ ለአልበም እና ለመጽሐፍ ምርቃት እንዲሁም ለማንኛውም ልዩ ድግስ ዘመናዊና ውብ የዲጂታል ጥሪ ካርዶችን እና ድረ-ገጾችን የሚያዘጋጅ ስቱዲዮ ነው።',
@@ -1978,10 +1967,11 @@
         samples_desc: 'በቀጥታ ከስልክዎ ላይ ከፍተው ይመልከቷቸው',
         tag_wedding: 'የሰርግ ጥሪ',
         tag_album_card: 'የጥሪ ካርድ ጀነሬተር',
-        tag_album_reveal: 'የአልበም ምርቃት',
+        tag_album_reveal: 'የምረቃ ግብዣ',
         smp1_desc: 'የሰርግ ድረ-ገጽ ከRSVP፣ የጊዜ ሰሌዳ፣ ካርታ እና ሙዚቃ ጋር።',
         smp2_desc: 'በእያንዳንዱ እንግዳ ስም ፈጣን ዲጂታል ጥሪ ካርድ የሚያዘጋጅ ድረ-ገጽ።',
-        smp3_desc: 'የክብር እንግዳ ፖስታ መክፈቻ አኒሜሽን ያለው ልዩ የአልበም ምርቃት ጥሪ።',
+        smp3_title: 'የምረቃ ግብዣ',
+        smp3_desc: 'ባህላዊ የሐበሻ ዲዛይን ያለው ዘመናዊ የምርቃት ዲጂታል ጥሪ ድረ-ገጽ።',
         btn_visit_live: 'በቀጥታ ይጎብኙ →',
         pricing_kicker: 'የዋጋ ዝርዝር',
         pricing_title: 'የዲጂታል ጥሪ ፓኬጆች',
@@ -2055,7 +2045,7 @@
         hero_cta_samples: 'View Samples',
         phone_album_card: 'AASTU ECSF · Yigebahal',
         phone_wedding: 'Wedding Invite',
-        phone_album_reveal: 'Album Release',
+        phone_album_reveal: 'Graduation Invite',
         about_kicker: 'About Us',
         about_title: 'What is Digital Metrya?',
         about_p1: 'Digital Metrya is a creative studio crafting modern, elegant digital invitation cards and full celebration websites for weddings, graduations, birthdays, album launches, book releases, and every special event.',
@@ -2096,10 +2086,11 @@
         samples_desc: 'Tap any project below to explore the live digital invitation',
         tag_wedding: 'Wedding',
         tag_album_card: 'Card Generator',
-        tag_album_reveal: 'Album Launch',
+        tag_album_reveal: 'Graduation',
         smp1_desc: 'Complete wedding website with RSVP, event schedule, Google Maps, and music.',
         smp2_desc: 'Personalized digital invitation card generator for every guest name.',
-        smp3_desc: 'Official album release invite featuring an interactive wax-seal envelope reveal.',
+        smp3_title: 'Habesha Graduation Invite',
+        smp3_desc: 'Modern Habesha-style digital graduation invitation with event details and RSVP.',
         btn_visit_live: 'Visit Live Demo →',
         pricing_kicker: 'Pricing',
         pricing_title: 'Digital Invitation Packages',
@@ -2243,17 +2234,6 @@
         btn.textContent = i18n[currentLang].enq_btn;
       }
     }
-
-    // Center the mobile side-scroll stage on AASTU ECSF Yigebahal
-    window.addEventListener('DOMContentLoaded', () => {
-      if (window.innerWidth <= 768) {
-        const stage = document.querySelector('.mobiles-stage');
-        const centerPhone = document.querySelector('.phone-center');
-        if (stage && centerPhone) {
-          stage.scrollLeft = centerPhone.offsetLeft - (stage.clientWidth - centerPhone.clientWidth) / 2;
-        }
-      }
-    });
   </script>
 </body>
 </html>
