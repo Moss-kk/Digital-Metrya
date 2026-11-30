@@ -15,17 +15,15 @@ module.exports = async function handler(req, res) {
     return res.status(501).json({ ok: false, configured: false });
   }
 
-  const { name = '', email = '', phone = '', event_type = '', categories = '', message = '' } = req.body || {};
+  const { name = '', phone = '', event_type = '', categories = '', message = '' } = req.body || {};
   const lines = [
     '📩 *New Digital Metrya Order / Enquiry*',
     '',
-    `👤 *Name:* ${name}`,
-    `📞 *Phone:* ${phone}`,
-    `✉️ *Email:* ${email}`,
-    `🎉 *Event:* ${[event_type, categories].filter(Boolean).join(' / ') || 'Not specified'}`,
-    '',
-    `📝 *Details:*\n${message}`,
-  ];
+    name ? `👤 *Name:* ${name}` : null,
+    phone ? `📞 *Phone:* ${phone}` : null,
+    (event_type || categories) ? `🎉 *Event:* ${[event_type, categories].filter(Boolean).join(' / ')}` : null,
+    message ? `\n📝 *Details:*\n${message}` : null,
+  ].filter(Boolean);
 
   try {
     const tgRes = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
