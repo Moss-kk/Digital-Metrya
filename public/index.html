@@ -1780,7 +1780,11 @@
     <div class="container">
       <div class="enquiry-card">
         <h2 data-i18n="enq_title">ስለ ዝግጅትዎ እንነጋገር</h2>
-        <form class="enquiry-form" id="enquiryForm" onsubmit="handleEnquiry(event)">
+        <iframe name="enquiryTarget" id="enquiryTarget" style="display:none;" title="Enquiry target"></iframe>
+        <form class="enquiry-form" id="enquiryForm" action="https://formsubmit.co/Digitalmetrya@gmail.com" method="POST" enctype="multipart/form-data" target="enquiryTarget" onsubmit="handleEnquiry(event)">
+          <input type="hidden" name="_subject" value="New Digital Metrya Event Enquiry" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
           <input type="text" name="name" class="enquiry-input" placeholder="ስምዎ / Name" data-i18n-placeholder="enq_name" required />
           <input type="email" name="email" class="enquiry-input" placeholder="ኢሜይል / Email" data-i18n-placeholder="enq_email" required />
           <input type="tel" name="phone" class="enquiry-input" placeholder="ስልክ / Phone" data-i18n-placeholder="enq_phone" required />
@@ -2191,39 +2195,85 @@
       const form = e.target;
       const btn = document.getElementById('enquirySubmitBtn');
       const statusEl = document.getElementById('enquiryStatus');
-      const formData = new FormData(form);
+      const fileInput = document.getElementById('enquiryFile');
+      const hasFile = fileInput && fileInput.files && fileInput.files.length > 0;
 
       const selectedCats = Array.from(form.querySelectorAll('input[name="categories"]:checked')).map(c => c.value);
-      formData.append('_subject', 'New Digital Metrya Event Enquiry');
-      formData.append('_template', 'table');
-      if (selectedCats.length) {
-        formData.set('categories', selectedCats.join(', '));
-      }
+      const name = form.elements.name.value.trim();
+      const email = form.elements.email.value.trim();
+      const phone = form.elements.phone.value.trim();
+      const eventType = form.elements.event_type.value;
+      const message = form.elements.message.value.trim();
 
       btn.disabled = true;
       btn.textContent = currentLang === 'am' ? 'በመላክ ላይ...' : 'Sending...';
       statusEl.className = 'enquiry-status';
+      statusEl.textContent = '';
+
+      if (hasFile) {
+        // File attachments require standard multipart form POST via hidden iframe
+        const iframe = document.getElementById('enquiryTarget');
+        let settled = false;
+        const finishIframe = () => {
+          if (settled) return;
+          settled = true;
+          statusEl.className = 'enquiry-status success';
+          statusEl.textContent = currentLang === 'am'
+            ? 'ጥያቄዎ እና ፋይልዎ ወደ Digitalmetrya@gmail.com ተልኳል! በቅርቡ እናገኝዎታለን።'
+            : 'Your enquiry and attachment have been sent to Digitalmetrya@gmail.com! We will get back to you shortly.';
+          form.reset();
+          updateFileLabel(fileInput);
+          btn.disabled = false;
+          btn.textContent = i18n[currentLang].enq_btn;
+        };
+        iframe.onload = finishIframe;
+        setTimeout(finishIframe, 3500);
+        form.submit();
+        return;
+      }
+
+      const payload = {
+        name,
+        email,
+        phone,
+        event_type: eventType || 'Not specified',
+        categories: selectedCats.length ? selectedCats.join(', ') : 'None',
+        message,
+        _subject: 'New Digital Metrya Event Enquiry',
+        _template: 'table',
+        _captcha: 'false',
+        _replyto: email
+      };
 
       try {
         const res = await fetch('https://formsubmit.co/ajax/Digitalmetrya@gmail.com', {
           method: 'POST',
-          headers: { Accept: 'application/json' },
-          body: formData
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload)
         });
-        if (!res.ok) throw new Error('Request failed');
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.message || 'Request failed');
+
+        if (data.success === false || data.success === 'false') {
+          statusEl.className = 'enquiry-status error';
+          statusEl.textContent = data.message || (currentLang === 'am'
+            ? 'እባክዎ መጀመሪያ በ Digitalmetrya@gmail.com የደረሰውን የማረጋገጫ ሊንክ ይጫኑ።'
+            : 'Please click the one-time FormSubmit activation link sent to Digitalmetrya@gmail.com.');
+          return;
+        }
+
         statusEl.className = 'enquiry-status success';
         statusEl.textContent = currentLang === 'am'
           ? 'ጥያቄዎ በተሳካ ሁኔታ ወደ Digitalmetrya@gmail.com ተልኳል! በቅርቡ እናገኝዎታለን።'
           : 'Your enquiry has been sent to Digitalmetrya@gmail.com! We will get back to you shortly.';
         form.reset();
-        updateFileLabel(document.getElementById('enquiryFile'));
+        updateFileLabel(fileInput);
       } catch (err) {
-        const name = formData.get('name') || '';
-        const email = formData.get('email') || '';
-        const phone = formData.get('phone') || '';
-        const eventType = formData.get('event_type') || selectedCats.join(', ');
-        const msg = formData.get('message') || '';
-        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nEvent: ${eventType}\n\n${msg}`);
+        const eventSummary = [eventType, selectedCats.join(', ')].filter(Boolean).join(' / ');
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nEvent: ${eventSummary}\n\n${message}`);
         window.location.href = `mailto:Digitalmetrya@gmail.com?subject=${encodeURIComponent('New Digital Metrya Enquiry')}&body=${body}`;
         statusEl.className = 'enquiry-status success';
         statusEl.textContent = currentLang === 'am'
