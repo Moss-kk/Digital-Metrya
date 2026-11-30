@@ -20,20 +20,20 @@
 
   <style>
     @font-face {
-      font-family: 'Loga Comic';
-      src: url('/font/Loga_Comic_Regular_17223f2ad8.ttf') format('truetype');
-      font-weight: 100 500;
+      font-family: 'Nael Goh';
+      src: url('/font/Nael_Goh_Regular_8a16f3f517.ttf') format('truetype');
+      font-weight: 100 600;
       font-style: normal;
       font-display: swap;
-      size-adjust: 122%;
+      size-adjust: 115%;
     }
     @font-face {
-      font-family: 'Loga Comic';
-      src: url('/font/Loga_Comic_Bold_da3a84d4e3.ttf') format('truetype');
-      font-weight: 600 900;
+      font-family: 'Nael Goh';
+      src: url('/font/Nael_Goh_Extra_Bold_de0f7b46b6.ttf') format('truetype');
+      font-weight: 700 900;
       font-style: normal;
       font-display: swap;
-      size-adjust: 122%;
+      size-adjust: 115%;
     }
 
     :root {
@@ -52,9 +52,9 @@
       --text-main: #1E0E42;
       --text-muted: #524B64;
 
-      --font-head: 'Space Grotesk', 'Loga Comic', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-body: 'Inter', 'Loga Comic', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-label: 'IBM Plex Mono', 'Loga Comic', 'Noto Sans Ethiopic', monospace;
+      --font-head: 'Space Grotesk', 'Nael Goh', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', 'Nael Goh', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-label: 'IBM Plex Mono', 'Nael Goh', 'Noto Sans Ethiopic', monospace;
 
       --radius-sm: 3px;
       --radius-md: 6px;
@@ -378,7 +378,7 @@
       background: var(--lavender-50);
     }
 
-    /* Static 3 Overlapping Mobiles Stage */
+    /* Static 3 Separate Mobiles Stage */
     .mobiles-stage-wrapper {
       width: 100%;
       display: flex;
@@ -388,26 +388,37 @@
     }
 
     .mobiles-stage {
-      position: relative;
-      width: 520px;
-      height: 430px;
-      max-width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      width: 100%;
+      max-width: 560px;
+      height: auto;
     }
 
     .mockup-phone {
-      position: absolute;
-      border-radius: 34px;
+      position: relative;
+      border-radius: 28px;
       background: #14121D;
-      padding: 9px;
+      padding: 7px;
       border: 2.5px solid #2E2942;
       box-shadow: var(--shadow-phone);
       display: block;
+      flex: 0 0 165px;
+      width: 165px;
+      height: 350px;
+      transition: transform 0.25s ease;
+    }
+
+    .mockup-phone:hover {
+      transform: translateY(-4px);
     }
 
     .phone-screen-img {
       width: 100%;
       height: 100%;
-      border-radius: 25px;
+      border-radius: 21px;
       overflow: hidden;
       background: #0F0D18;
       position: relative;
@@ -430,43 +441,19 @@
       background: rgba(17, 7, 38, 0.84);
       backdrop-filter: blur(8px);
       color: #FFFFFF;
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 700;
-      padding: 4px 11px;
+      padding: 4px 10px;
       border-radius: 999px;
       white-space: nowrap;
       border: 1px solid rgba(255, 255, 255, 0.16);
     }
 
-    /* Left Phone: Yigebahal Album Card Generator */
-    .phone-left {
-      width: 185px;
-      height: 375px;
-      left: 16px;
-      bottom: 16px;
-      transform: rotate(-7deg);
-      z-index: 2;
-    }
-
-    /* Center Phone: Tamirat & Deborah Wedding */
     .phone-center {
-      width: 205px;
-      height: 415px;
-      left: 50%;
-      bottom: 0;
-      transform: translateX(-50%);
-      z-index: 4;
+      flex: 0 0 182px;
+      width: 182px;
+      height: 386px;
       border-color: var(--gold);
-    }
-
-    /* Right Phone: Hiliwe Album Reveal Invite */
-    .phone-right {
-      width: 185px;
-      height: 375px;
-      right: 16px;
-      bottom: 16px;
-      transform: rotate(7deg);
-      z-index: 2;
     }
 
     @media (max-width: 768px) {

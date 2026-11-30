@@ -1,4 +1,4 @@
-Font: Loga Comic
+Font: Nael Goh
 Designer: Unknown Designer
 Source: Font.et
 ----------------------------------------
