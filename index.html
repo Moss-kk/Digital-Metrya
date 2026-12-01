@@ -920,21 +920,63 @@
       color: var(--white);
     }
 
+    .pricing-price-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
     .pricing-amount {
       font-size: 30px;
       font-weight: 800;
       color: var(--purple-600);
-      margin-bottom: 6px;
     }
 
     .pricing-card.featured .pricing-amount {
       color: var(--gold-light);
     }
 
-    .pricing-amount span {
-      font-size: 14px;
-      font-weight: 500;
-      opacity: 0.75;
+    .pricing-old {
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: line-through;
+      color: var(--text-muted);
+      opacity: 0.65;
+    }
+
+    .pricing-card.featured .pricing-old {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .discount-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: var(--radius-full);
+      background: #DCFCE7;
+      color: #166534;
+    }
+
+    .pricing-card.featured .discount-tag {
+      background: rgba(240, 223, 160, 0.2);
+      color: var(--gold-light);
+    }
+
+    .discount-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding: 7px 16px;
+      border-radius: var(--radius-full);
+      background: #FEF3C7;
+      color: #92400E;
+      border: 1px solid #FDE68A;
+      font-size: 13px;
+      font-weight: 700;
     }
 
     .tier-sub {
@@ -1640,6 +1682,7 @@
         <span class="section-kicker" data-i18n="pricing_kicker">የዋጋ ዝርዝር</span>
         <h2 class="section-title" data-i18n="pricing_title">የዲጂታል ጥሪ ፓኬጆች</h2>
         <p class="section-desc" data-i18n="pricing_desc">ከዝግጅትዎ ጋር የሚስማማውን ፓኬጅ ይምረጡ</p>
+        <div class="discount-banner" data-i18n="pricing_discount_banner">⏳ የተወሰነ ጊዜ ልዩ ቅናሽ — በሁሉም ፓኬጆች እስከ 25% ቅናሽ!</div>
       </div>
 
       <div class="pricing-grid">
@@ -1647,7 +1690,11 @@
         <div class="pricing-card">
           <div class="tier-label">Essential</div>
           <h3 data-i18n="t1_name">መሰረታዊ</h3>
-          <div class="pricing-amount">6,000 <span data-i18n="currency">ብር</span></div>
+          <div class="pricing-price-row">
+            <div class="pricing-amount" data-i18n="t1_price">6,000 ብር</div>
+            <span class="pricing-old" data-i18n="t1_old_price">8,000 ብር</span>
+            <span class="discount-tag" data-i18n="discount_badge">25% ቅናሽ</span>
+          </div>
           <div class="tier-sub" data-i18n="t1_sub">ለቀላል ዝግጅት እና አነስተኛ ድግስ</div>
 
           <ul class="feature-list">
@@ -1673,7 +1720,11 @@
         <div class="pricing-card">
           <div class="tier-label">Signature</div>
           <h3 data-i18n="t2_name">መደበኛ</h3>
-          <div class="pricing-amount">11,500 <span data-i18n="currency">ብር</span></div>
+          <div class="pricing-price-row">
+            <div class="pricing-amount" data-i18n="t2_price">11,500 ብር</div>
+            <span class="pricing-old" data-i18n="t2_old_price">15,000 ብር</span>
+            <span class="discount-tag" data-i18n="discount_badge">25% ቅናሽ</span>
+          </div>
           <div class="tier-sub" data-i18n="t2_sub">ለተሟላ የሰርግ ዝግጅት</div>
 
           <ul class="feature-list">
@@ -1700,7 +1751,11 @@
           <div class="featured-badge" data-i18n="most_popular">ተመራጭ</div>
           <div class="tier-label">Royal</div>
           <h3 data-i18n="t3_name">ልዩ (ሮያል)</h3>
-          <div class="pricing-amount">16,500 <span data-i18n="currency">ብር</span></div>
+          <div class="pricing-price-row">
+            <div class="pricing-amount" data-i18n="t3_price">16,500 ብር</div>
+            <span class="pricing-old" data-i18n="t3_old_price">22,000 ብር</span>
+            <span class="discount-tag" data-i18n="discount_badge">25% ቅናሽ</span>
+          </div>
           <div class="tier-sub" data-i18n="t3_sub">ውብ እና የተሟላ ልዩ ድግስ</div>
 
           <ul class="feature-list">
@@ -1726,7 +1781,11 @@
         <div class="pricing-card">
           <div class="tier-label">Imperial</div>
           <h3 data-i18n="t4_name">ንጉሣዊ</h3>
-          <div class="pricing-amount">24,500 <span data-i18n="currency">ብር</span></div>
+          <div class="pricing-price-row">
+            <div class="pricing-amount" data-i18n="t4_price">24,500 ብር</div>
+            <span class="pricing-old" data-i18n="t4_old_price">32,000 ብር</span>
+            <span class="discount-tag" data-i18n="discount_badge">25% ቅናሽ</span>
+          </div>
           <div class="tier-sub" data-i18n="t4_sub">ሙሉ በሙሉ VIP እና ያልተገደበ</div>
 
           <ul class="feature-list">
@@ -1760,23 +1819,23 @@
           <div class="addons-grid">
             <div class="addon-row">
               <span data-i18n="ad_domain">የግል ድረ-ገጽ ስም (Domain)</span>
-              <span class="addon-cost">+2,500 ብር</span>
+              <span class="addon-cost" data-i18n="ad_domain_cost">+2,500 ብር</span>
             </div>
             <div class="addon-row">
               <span data-i18n="ad_express">አስቸኳይ ዝግጅት (24 ሰዓት)</span>
-              <span class="addon-cost">+3,000 ብር</span>
+              <span class="addon-cost" data-i18n="ad_express_cost">+3,000 ብር</span>
             </div>
             <div class="addon-row">
               <span data-i18n="ad_lang">ተጨማሪ ቋንቋ</span>
-              <span class="addon-cost">+2,000 ብር</span>
+              <span class="addon-cost" data-i18n="ad_lang_cost">+2,000 ብር</span>
             </div>
             <div class="addon-row">
               <span data-i18n="ad_rev">ተጨማሪ ማስተካከያ ዙር</span>
-              <span class="addon-cost">+500 ብር</span>
+              <span class="addon-cost" data-i18n="ad_rev_cost">+500 ብር</span>
             </div>
             <div class="addon-row">
               <span data-i18n="ad_ext">የጊዜ ማራዘሚያ (3 ወራት)</span>
-              <span class="addon-cost">+1,000 ብር</span>
+              <span class="addon-cost" data-i18n="ad_ext_cost">+1,000 ብር</span>
             </div>
           </div>
         </div>
@@ -1985,6 +2044,21 @@
         pricing_kicker: 'የዋጋ ዝርዝር',
         pricing_title: 'የዲጂታል ጥሪ ፓኬጆች',
         pricing_desc: 'ከዝግጅትዎ ጋር የሚስማማውን ፓኬጅ ይምረጡ',
+        pricing_discount_banner: '⏳ የተወሰነ ጊዜ ልዩ ቅናሽ — በሁሉም ፓኬጆች እስከ 25% ቅናሽ!',
+        discount_badge: '25% ቅናሽ',
+        t1_price: '6,000 ብር',
+        t1_old_price: '8,000 ብር',
+        t2_price: '11,500 ብር',
+        t2_old_price: '15,000 ብር',
+        t3_price: '16,500 ብር',
+        t3_old_price: '22,000 ብር',
+        t4_price: '24,500 ብር',
+        t4_old_price: '32,000 ብር',
+        ad_domain_cost: '+2,500 ብር',
+        ad_express_cost: '+3,000 ብር',
+        ad_lang_cost: '+2,000 ብር',
+        ad_rev_cost: '+500 ብር',
+        ad_ext_cost: '+1,000 ብር',
         currency: 'ብር',
         most_popular: 'ተመራጭ',
         t1_name: 'መሰረታዊ',
@@ -2105,7 +2179,22 @@
         pricing_kicker: 'Pricing',
         pricing_title: 'Digital Invitation Packages',
         pricing_desc: 'Choose the package that best fits your celebration',
-        currency: 'ETB',
+        pricing_discount_banner: '⏳ Limited-Time Launch Discount — Save up to 25% on all packages!',
+        discount_badge: 'Save 25%',
+        currency: 'USD',
+        t1_price: '$49',
+        t1_old_price: '$69',
+        t2_price: '$95',
+        t2_old_price: '$129',
+        t3_price: '$135',
+        t3_old_price: '$179',
+        t4_price: '$199',
+        t4_old_price: '$259',
+        ad_domain_cost: '+$20',
+        ad_express_cost: '+$25',
+        ad_lang_cost: '+$15',
+        ad_rev_cost: '+$5',
+        ad_ext_cost: '+$10',
         most_popular: 'Most Popular',
         t1_name: 'Essential',
         t1_sub: 'Simple & clean for intimate celebrations',

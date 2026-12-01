@@ -1,0 +1,360 @@
+{
+  "communities": {
+    "0": [
+      "index_brand_metadata",
+      "index_enquiry_form",
+      "index_hero_mobiles_showcase",
+      "index_i18n_engine",
+      "index_landing_page",
+      "index_live_samples",
+      "index_nael_goh_font_face",
+      "index_paper_vs_digital",
+      "index_pricing_packages",
+      "index_services_catalog",
+      "public_404_not_found_page",
+      "public_font_license_nael_goh",
+      "public_index_enquiry_handler",
+      "public_index_landing_page",
+      "public_index_pricing_packages",
+      "public_wedding_index_brand_tokens",
+      "public_wedding_index_calendar_ics",
+      "public_wedding_index_countdown",
+      "public_wedding_index_event_details",
+      "public_wedding_index_melody_synth",
+      "public_wedding_index_packages",
+      "public_wedding_index_page",
+      "public_wedding_index_rsvp_handler",
+      "wedding_index_brand_tokens",
+      "wedding_index_packages",
+      "wedding_index_page",
+      "wedding_index_rsvp_and_audio",
+      "wedding_preview_digitalmetrya_i18n",
+      "wedding_preview_digitalmetrya_page",
+      "wedding_preview_digitalmetrya_pricing",
+      "wedding_preview_digitalmetrya_samples",
+      "wedding_preview_index_packages",
+      "wedding_preview_index_page",
+      "wedding_preview_index_rsvp"
+    ],
+    "1": [
+      "docs_00_readme_build_pack",
+      "docs_01_brand_system_colors",
+      "docs_01_brand_system_doc",
+      "docs_01_brand_system_identity",
+      "docs_01_brand_system_layout",
+      "docs_01_brand_system_logo_rules",
+      "docs_01_brand_system_voice",
+      "docs_02_strategy_five_second_test",
+      "docs_02_strategy_purple_brand_risk",
+      "docs_03_sitemap_and_copy_bilingual_switch",
+      "docs_03_sitemap_and_copy_doc",
+      "docs_03_sitemap_and_copy_home_sections",
+      "docs_03_sitemap_and_copy_order_flow",
+      "docs_03_sitemap_and_copy_seo_basics",
+      "docs_03_sitemap_and_copy_sitemap",
+      "docs_04_design_direction_anti_ai_rules",
+      "docs_04_design_direction_components",
+      "docs_04_design_direction_doc",
+      "docs_04_design_direction_hero_spec",
+      "docs_04_design_direction_motion",
+      "docs_04_design_direction_performance_a11y",
+      "docs_04_design_direction_real_artifacts",
+      "docs_05_tech_and_build_plan_data_model",
+      "docs_05_tech_and_build_plan_doc",
+      "docs_05_tech_and_build_plan_dod",
+      "docs_05_tech_and_build_plan_qr_telegram",
+      "docs_05_tech_and_build_plan_stack",
+      "docs_06_vibe_coding_prompts_brand_audit",
+      "docs_06_vibe_coding_prompts_doc",
+      "docs_06_vibe_coding_prompts_sequence",
+      "docs_claude_always_never_rules",
+      "docs_claude_doc"
+    ],
+    "2": [
+      "brand_app_icon_asset",
+      "brand_app_icon_white_emblem",
+      "brand_brand_sheet_asset",
+      "brand_brand_sheet_color_accent_ede9fe",
+      "brand_brand_sheet_color_primary_6d28d9",
+      "brand_brand_sheet_color_secondary_a78bfa",
+      "brand_brand_sheet_pillars_ideas_content_impact",
+      "brand_brand_sheet_stacked_layout",
+      "brand_brand_sheet_stamp_design",
+      "brand_brand_sheet_tagline",
+      "brand_brand_sheet_wordmark",
+      "brand_icon_only_asset",
+      "brand_icon_only_sparkle_swoosh_emblem",
+      "brand_logo_asset",
+      "brand_logo_horizontal_asset",
+      "brand_logo_mark_asset",
+      "docs_logo_horizontal_reference_asset",
+      "public_brand_app_icon_asset",
+      "public_brand_brand_sheet_asset",
+      "public_brand_icon_only_asset",
+      "public_brand_logo_asset",
+      "public_brand_logo_horizontal_asset",
+      "public_brand_logo_mark_asset"
+    ],
+    "3": [
+      "build",
+      "build_brandsources",
+      "build_copydirtopublic",
+      "build_fontdir",
+      "build_fs",
+      "build_path",
+      "build_publicbranddir",
+      "build_publicdir",
+      "build_publicsamplesdir",
+      "build_publicweddingdir",
+      "build_rootindexhtml",
+      "build_samplessources",
+      "build_weddingpreviewhtml",
+      "build_wpassetsdir",
+      "ref_fs",
+      "ref_http",
+      "ref_path",
+      "server",
+      "server_fs",
+      "server_http",
+      "server_mime",
+      "server_path",
+      "server_server"
+    ],
+    "4": [
+      "docs_00_readme_open_decisions",
+      "docs_01_brand_system_typography",
+      "docs_02_strategy_audience",
+      "docs_02_strategy_conversion_goals",
+      "docs_02_strategy_doc",
+      "docs_02_strategy_occasions",
+      "docs_02_strategy_offer_structure",
+      "docs_02_strategy_positioning",
+      "docs_05_tech_and_build_plan_phases",
+      "docs_07_marketing_launch_channels",
+      "docs_07_marketing_launch_doc",
+      "docs_07_marketing_launch_goal",
+      "docs_07_marketing_launch_metrics",
+      "docs_07_marketing_launch_referral_loop",
+      "font_license_doc",
+      "font_license_nael_goh",
+      "readme_digital_metrya",
+      "readme_packages",
+      "readme_preview_server",
+      "readme_roadmap",
+      "readme_wedding_sample"
+    ],
+    "5": [
+      "public_samples_demo_album_invit_bilingual_am_en_toggle",
+      "public_samples_demo_album_invit_ethiopian_border_motif",
+      "public_samples_demo_album_invit_graduation_melody_player",
+      "public_samples_demo_album_invit_graduation_preview_ui",
+      "public_samples_demo_tamirat_deborah_jpg_rsvp_schedule_actions",
+      "public_samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "public_samples_demo_tamirat_deborah_png_wedding_hero_ui",
+      "public_samples_digital_metrya_couple_brand_identity",
+      "public_samples_digital_metrya_couple_brand_promo_graphic",
+      "public_samples_tamirat_deborah_phone_mockup_promo",
+      "samples_demo_album_invit_graduation_preview_ui",
+      "samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "samples_demo_tamirat_deborah_png_wedding_hero_ui",
+      "samples_digital_metrya_couple_brand_promo_graphic",
+      "samples_tamirat_deborah_phone_mockup_promo"
+    ],
+    "6": [
+      "package",
+      "package_author",
+      "package_dependencies",
+      "package_description",
+      "package_keywords",
+      "package_license",
+      "package_name",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_scripts_start",
+      "package_version"
+    ],
+    "7": [
+      "public_samples_demo_album_invit_aastu_album_envelope_cover",
+      "public_samples_demo_album_invit_wax_seal_open_cta",
+      "public_samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "public_samples_demo_yigebahal_album_jpg_event_details_card",
+      "public_samples_demo_yigebahal_album_jpg_single_multi_mode_pattern",
+      "public_samples_demo_yigebahal_album_png_card_generator_ui",
+      "samples_demo_album_invit_aastu_album_envelope_cover",
+      "samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "samples_demo_yigebahal_album_png_card_generator_ui"
+    ],
+    "8": [
+      "vercel",
+      "vercel_buildcommand",
+      "vercel_cleanurls",
+      "vercel_framework",
+      "vercel_outputdirectory",
+      "vercel_rewrites",
+      "vercel_trailingslash",
+      "vercel_version"
+    ],
+    "9": [
+      "api_enquiry"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07308377896613191,
+    "1": 0.1028225806451613,
+    "2": 0.11067193675889328,
+    "3": 0.09090909090909091,
+    "4": 0.11904761904761904,
+    "5": 0.14285714285714285,
+    "6": 0.16666666666666666,
+    "7": 0.25,
+    "8": 0.25,
+    "9": 1.0
+  },
+  "gods": [
+    {
+      "id": "docs_04_design_direction_doc",
+      "label": "04-design-direction Design Direction",
+      "degree": 12
+    },
+    {
+      "id": "brand_brand_sheet_asset",
+      "label": "Digital Metrya Brand Sheet (brand/brand-sheet.jpg)",
+      "degree": 12
+    },
+    {
+      "id": "docs_01_brand_system_doc",
+      "label": "01-brand-system Brand Guidelines v1",
+      "degree": 11
+    },
+    {
+      "id": "index_landing_page",
+      "label": "Digital Metrya Landing Page (index.html)",
+      "degree": 10
+    },
+    {
+      "id": "public_wedding_index_page",
+      "label": "Tamirat & Deborah Wedding Invitation Page (public/wedding/index.html)",
+      "degree": 10
+    },
+    {
+      "id": "docs_00_readme_build_pack",
+      "label": "00-README Website Build Pack Index",
+      "degree": 9
+    },
+    {
+      "id": "docs_02_strategy_doc",
+      "label": "02-strategy Website Strategy",
+      "degree": 9
+    },
+    {
+      "id": "docs_03_sitemap_and_copy_doc",
+      "label": "03-sitemap-and-copy Sitemap & Copy Specification",
+      "degree": 9
+    },
+    {
+      "id": "docs_05_tech_and_build_plan_doc",
+      "label": "05-tech-and-build-plan Tech & Build Plan",
+      "degree": 7
+    },
+    {
+      "id": "docs_07_marketing_launch_doc",
+      "label": "07-marketing-launch Marketing & Launch Plan",
+      "degree": 7
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Public Brand Sheet (public/brand/brand-sheet.jpg)",
+      "target": "Digital Metrya Brand Sheet (brand/brand-sheet.jpg)",
+      "source_files": [
+        "public/brand/brand-sheet.jpg",
+        "brand/brand-sheet.jpg"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link; peripheral node `Public Brand Sheet (public/brand/brand-sheet.jpg)` unexpectedly reaches hub `Digital Metrya Brand Sheet (brand/brand-sheet.jpg)`"
+    },
+    {
+      "source": "Horizontal Reference Logo (docs/logo-horizontal-reference.png)",
+      "target": "Horizontal Logo (brand/logo-horizontal.png)",
+      "source_files": [
+        "docs/logo-horizontal-reference.png",
+        "brand/logo-horizontal.png"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link; peripheral node `Horizontal Reference Logo (docs/logo-horizontal-reference.png)` unexpectedly reaches hub `Horizontal Logo (brand/logo-horizontal.png)`"
+    },
+    {
+      "source": "Public Horizontal Logo (public/brand/logo-horizontal.png)",
+      "target": "Horizontal Logo (brand/logo-horizontal.png)",
+      "source_files": [
+        "public/brand/logo-horizontal.png",
+        "brand/logo-horizontal.png"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link; peripheral node `Public Horizontal Logo (public/brand/logo-horizontal.png)` unexpectedly reaches hub `Horizontal Logo (brand/logo-horizontal.png)`"
+    },
+    {
+      "source": "Selamawit Tesfaye Graduation Invitation Preview UI (samples)",
+      "target": "Selamawit Tesfaye Graduation Invitation Preview UI",
+      "source_files": [
+        "samples/demo-album-invit.jpg",
+        "public/samples/demo-album-invit.jpg"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link; peripheral node `Selamawit Tesfaye Graduation Invitation Preview UI (samples)` unexpectedly reaches hub `Selamawit Tesfaye Graduation Invitation Preview UI`"
+    },
+    {
+      "source": "Tamirat and Deborah Wedding Invitation Hero UI (samples JPG)",
+      "target": "Tamirat and Deborah Wedding Invitation Hero UI (JPG)",
+      "source_files": [
+        "samples/demo-tamirat-deborah.jpg",
+        "public/samples/demo-tamirat-deborah.jpg"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link; peripheral node `Tamirat and Deborah Wedding Invitation Hero UI (samples JPG)` unexpectedly reaches hub `Tamirat and Deborah Wedding Invitation Hero UI (JPG)`"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `00-README Website Build Pack Index` connect `Community 1` to `Community 4`?",
+      "why": "High betweenness centrality (0.026) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 4 inferred relationships involving `Digital Metrya Brand Sheet (brand/brand-sheet.jpg)` (e.g. with `Smartphone and Quill Emblem with Swoosh and Sparkles` and `Icon Only Asset (brand/icon-only.png)`) actually correct?",
+      "why": "`Digital Metrya Brand Sheet (brand/brand-sheet.jpg)` has 4 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Brand Identity & Mobile Phone + Quill Symbol`, `12-Column Grid & Spacing Tokens`, `Warm, Jargon-Free Brand Voice` to the rest of the system?",
+      "why": "46 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07308377896613191 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `01-brand-system Brand Guidelines v1` connect `Community 1` to `Community 4`?",
+      "why": "High betweenness centrality (0.023) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `Tamirat & Deborah Wedding Invitation Page (public/wedding/index.html)` (e.g. with `Live Sample Projects (Tamirat & Deborah, Yigebahal, Habesha Graduation)` and `Tamirat & Deborah Wedding Page (wedding/index.html)`) actually correct?",
+      "why": "`Tamirat & Deborah Wedding Invitation Page (public/wedding/index.html)` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1028225806451613 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

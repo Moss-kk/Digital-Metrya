@@ -1,0 +1,603 @@
+{
+  "nodes": [
+    {
+      "id": "brand_app_icon_asset",
+      "label": "App Icon (brand/app-icon.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\app-icon.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_app_icon_white_emblem",
+      "label": "Simplified White Smartphone and Quill Nib Emblem",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\app-icon.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_asset",
+      "label": "Digital Metrya Brand Sheet (brand/brand-sheet.jpg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_wordmark",
+      "label": "Digital Metrya Wordmark",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_stacked_layout",
+      "label": "Stacked Logo Layout Variant",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_stamp_design",
+      "label": "Circular Stamp Design Variant",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_color_primary_6d28d9",
+      "label": "Primary Brand Color #6D28D9",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_color_secondary_a78bfa",
+      "label": "Secondary Brand Color #A78BFA",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_color_accent_ede9fe",
+      "label": "Accent Brand Color #EDE9FE",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_pillars_ideas_content_impact",
+      "label": "Brand Pillars: Ideas, Content, Impact",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_brand_sheet_tagline",
+      "label": "Tagline: Digital Solutions for a Brighter Tomorrow",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_icon_only_asset",
+      "label": "Icon Only Asset (brand/icon-only.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\icon-only.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_icon_only_sparkle_swoosh_emblem",
+      "label": "Smartphone and Quill Emblem with Swoosh and Sparkles",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\icon-only.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_logo_horizontal_asset",
+      "label": "Horizontal Logo (brand/logo-horizontal.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-horizontal.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_logo_mark_asset",
+      "label": "Logo Mark (brand/logo-mark.jpg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-mark.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_logo_asset",
+      "label": "Primary Logo (brand/logo.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_logo_horizontal_reference_asset",
+      "label": "Horizontal Reference Logo (docs/logo-horizontal-reference.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\docs\\logo-horizontal-reference.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_brand_app_icon_asset",
+      "label": "Public App Icon (public/brand/app-icon.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\app-icon.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_brand_brand_sheet_asset",
+      "label": "Public Brand Sheet (public/brand/brand-sheet.jpg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_brand_icon_only_asset",
+      "label": "Public Icon Only (public/brand/icon-only.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\icon-only.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_brand_logo_horizontal_asset",
+      "label": "Public Horizontal Logo (public/brand/logo-horizontal.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo-horizontal.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_brand_logo_mark_asset",
+      "label": "Public Logo Mark (public/brand/logo-mark.jpg)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo-mark.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_brand_logo_asset",
+      "label": "Public Primary Logo (public/brand/logo.png)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "brand_app_icon_asset",
+      "target": "brand_app_icon_white_emblem",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\app-icon.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_wordmark",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_stacked_layout",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_stamp_design",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_color_primary_6d28d9",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_color_secondary_a78bfa",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_color_accent_ede9fe",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_pillars_ideas_content_impact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_tagline",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_icon_only_asset",
+      "target": "brand_icon_only_sparkle_swoosh_emblem",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\icon-only.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_brand_sheet_asset",
+      "target": "brand_icon_only_sparkle_swoosh_emblem",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_logo_horizontal_asset",
+      "target": "brand_icon_only_sparkle_swoosh_emblem",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-horizontal.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_logo_horizontal_asset",
+      "target": "brand_brand_sheet_wordmark",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-horizontal.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_logo_horizontal_asset",
+      "target": "brand_brand_sheet_asset",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-horizontal.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_icon_only_asset",
+      "target": "brand_brand_sheet_asset",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\icon-only.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_app_icon_asset",
+      "target": "brand_brand_sheet_color_primary_6d28d9",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\app-icon.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_app_icon_white_emblem",
+      "target": "brand_icon_only_sparkle_swoosh_emblem",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\app-icon.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_logo_mark_asset",
+      "target": "brand_app_icon_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-mark.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_logo_mark_asset",
+      "target": "brand_app_icon_white_emblem",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-mark.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "brand_logo_asset",
+      "target": "brand_logo_horizontal_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_logo_horizontal_reference_asset",
+      "target": "brand_logo_horizontal_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\docs\\logo-horizontal-reference.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_logo_horizontal_reference_asset",
+      "target": "brand_brand_sheet_wordmark",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\docs\\logo-horizontal-reference.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_brand_app_icon_asset",
+      "target": "brand_app_icon_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\app-icon.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_brand_brand_sheet_asset",
+      "target": "brand_brand_sheet_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\brand-sheet.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_brand_icon_only_asset",
+      "target": "brand_icon_only_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\icon-only.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_brand_logo_horizontal_asset",
+      "target": "brand_logo_horizontal_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo-horizontal.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_brand_logo_mark_asset",
+      "target": "brand_logo_mark_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo-mark.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_brand_logo_asset",
+      "target": "brand_logo_asset",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "digital_metrya_brand_palette",
+      "label": "Digital Metrya Brand Color Palette",
+      "nodes": [
+        "brand_brand_sheet_color_primary_6d28d9",
+        "brand_brand_sheet_color_secondary_a78bfa",
+        "brand_brand_sheet_color_accent_ede9fe"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg"
+    },
+    {
+      "id": "digital_metrya_core_brand_assets",
+      "label": "Digital Metrya Core Brand Visual Assets",
+      "nodes": [
+        "brand_brand_sheet_asset",
+        "brand_logo_horizontal_asset",
+        "brand_icon_only_asset",
+        "brand_app_icon_asset",
+        "brand_logo_mark_asset",
+        "brand_logo_asset"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg"
+    },
+    {
+      "id": "digital_metrya_public_brand_mirrors",
+      "label": "Public Brand Directory Mirrors",
+      "nodes": [
+        "public_brand_app_icon_asset",
+        "public_brand_brand_sheet_asset",
+        "public_brand_icon_only_asset",
+        "public_brand_logo_horizontal_asset",
+        "public_brand_logo_mark_asset",
+        "public_brand_logo_asset"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\brand-sheet.jpg"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\app-icon.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\brand-sheet.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\icon-only.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-horizontal.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo-mark.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\brand\\logo.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\docs\\logo-horizontal-reference.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\app-icon.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\brand-sheet.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\icon-only.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo-horizontal.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo-mark.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\brand\\logo.png": 1
+  }
+}

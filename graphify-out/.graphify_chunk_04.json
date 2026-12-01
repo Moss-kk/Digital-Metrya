@@ -1,0 +1,573 @@
+{
+  "nodes": [
+    {
+      "id": "public_samples_demo_album_invit_graduation_preview_ui",
+      "label": "Selamawit Tesfaye Graduation Invitation Preview UI",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_album_invit_bilingual_am_en_toggle",
+      "label": "Bilingual Amharic-English Switcher Pattern",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_album_invit_graduation_melody_player",
+      "label": "Graduation Melody Audio Player Widget",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_album_invit_ethiopian_border_motif",
+      "label": "Traditional Ethiopian Geometric Border Motif",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_album_invit_aastu_album_envelope_cover",
+      "label": "AASTU ECSF Album Launch Sealed Envelope Cover UI",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_album_invit_wax_seal_open_cta",
+      "label": "Musical Note Wax Seal & Open Invitation CTA",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "label": "Tamirat and Deborah Wedding Invitation Hero UI (JPG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-tamirat-deborah.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_tamirat_deborah_jpg_rsvp_schedule_actions",
+      "label": "Wedding RSVP and Schedule Action Pattern",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-tamirat-deborah.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_tamirat_deborah_png_wedding_hero_ui",
+      "label": "Tamirat and Deborah Wedding Invitation Hero UI (PNG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-tamirat-deborah.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "label": "AASTU ECSF Yigebahal Digital Invitation Card Generator UI (JPG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_yigebahal_album_jpg_single_multi_mode_pattern",
+      "label": "Single vs Multiple Card Batch Generation Mode",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_yigebahal_album_jpg_event_details_card",
+      "label": "Yigebahal Album Launch Event Card (5 Dec 2026, Mekanisa Mekane Yesus)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_demo_yigebahal_album_png_card_generator_ui",
+      "label": "AASTU ECSF Yigebahal Digital Invitation Card Generator UI (PNG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_digital_metrya_couple_brand_promo_graphic",
+      "label": "Digital Metrya Brand Promotional Graphic",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\digital-metrya-couple.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_digital_metrya_couple_brand_identity",
+      "label": "Digital Metrya Brand Identity (Purple Quill Logo & digitalmetrya.com)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\digital-metrya-couple.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_tamirat_deborah_phone_mockup_promo",
+      "label": "Digital Metrya Digital Wedding Invitations Phone Mockup Promo",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\tamirat-deborah-phone.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "samples_demo_album_invit_graduation_preview_ui",
+      "label": "Selamawit Tesfaye Graduation Invitation Preview UI (samples)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "samples_demo_album_invit_aastu_album_envelope_cover",
+      "label": "AASTU ECSF Album Launch Sealed Envelope Cover UI (samples)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-album-invit.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "label": "Tamirat and Deborah Wedding Invitation Hero UI (samples JPG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-tamirat-deborah.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "samples_demo_tamirat_deborah_png_wedding_hero_ui",
+      "label": "Tamirat and Deborah Wedding Invitation Hero UI (samples PNG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-tamirat-deborah.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "label": "AASTU ECSF Yigebahal Digital Invitation Card Generator UI (samples JPG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-yigebahal-album.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "samples_demo_yigebahal_album_png_card_generator_ui",
+      "label": "AASTU ECSF Yigebahal Digital Invitation Card Generator UI (samples PNG)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-yigebahal-album.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "samples_digital_metrya_couple_brand_promo_graphic",
+      "label": "Digital Metrya Brand Promotional Graphic (samples)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\digital-metrya-couple.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "samples_tamirat_deborah_phone_mockup_promo",
+      "label": "Digital Metrya Digital Wedding Invitations Phone Mockup Promo (samples)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\tamirat-deborah-phone.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "public_samples_demo_album_invit_graduation_preview_ui",
+      "target": "public_samples_demo_album_invit_bilingual_am_en_toggle",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_album_invit_graduation_preview_ui",
+      "target": "public_samples_demo_album_invit_graduation_melody_player",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_album_invit_graduation_preview_ui",
+      "target": "public_samples_demo_album_invit_ethiopian_border_motif",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_album_invit_graduation_preview_ui",
+      "target": "public_samples_digital_metrya_couple_brand_identity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_album_invit_aastu_album_envelope_cover",
+      "target": "public_samples_demo_album_invit_wax_seal_open_cta",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_album_invit_aastu_album_envelope_cover",
+      "target": "public_samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "target": "public_samples_demo_tamirat_deborah_jpg_rsvp_schedule_actions",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-tamirat-deborah.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "target": "public_samples_demo_album_invit_bilingual_am_en_toggle",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-tamirat-deborah.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "target": "public_samples_demo_tamirat_deborah_png_wedding_hero_ui",
+      "relation": "semantically_similar_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-tamirat-deborah.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "target": "public_samples_demo_yigebahal_album_jpg_single_multi_mode_pattern",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "target": "public_samples_demo_yigebahal_album_jpg_event_details_card",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_yigebahal_album_jpg_event_details_card",
+      "target": "public_samples_demo_album_invit_wax_seal_open_cta",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "target": "public_samples_demo_yigebahal_album_png_card_generator_ui",
+      "relation": "semantically_similar_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_digital_metrya_couple_brand_promo_graphic",
+      "target": "public_samples_digital_metrya_couple_brand_identity",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\digital-metrya-couple.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_tamirat_deborah_phone_mockup_promo",
+      "target": "public_samples_digital_metrya_couple_brand_identity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\tamirat-deborah-phone.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_tamirat_deborah_phone_mockup_promo",
+      "target": "public_samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\tamirat-deborah-phone.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "samples_demo_album_invit_graduation_preview_ui",
+      "target": "public_samples_demo_album_invit_graduation_preview_ui",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-album-invit.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "samples_demo_album_invit_aastu_album_envelope_cover",
+      "target": "public_samples_demo_album_invit_aastu_album_envelope_cover",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-album-invit.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "target": "public_samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-tamirat-deborah.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "samples_demo_tamirat_deborah_png_wedding_hero_ui",
+      "target": "public_samples_demo_tamirat_deborah_png_wedding_hero_ui",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-tamirat-deborah.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "target": "public_samples_demo_yigebahal_album_jpg_card_generator_ui",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-yigebahal-album.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "samples_demo_yigebahal_album_png_card_generator_ui",
+      "target": "public_samples_demo_yigebahal_album_png_card_generator_ui",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-yigebahal-album.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "samples_digital_metrya_couple_brand_promo_graphic",
+      "target": "public_samples_digital_metrya_couple_brand_promo_graphic",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\digital-metrya-couple.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "samples_tamirat_deborah_phone_mockup_promo",
+      "target": "public_samples_tamirat_deborah_phone_mockup_promo",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\tamirat-deborah-phone.jpg",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "digital_metrya_brand_showcase",
+      "label": "Digital Metrya Brand & Invitation Platform Showcase",
+      "nodes": [
+        "public_samples_digital_metrya_couple_brand_identity",
+        "public_samples_digital_metrya_couple_brand_promo_graphic",
+        "public_samples_tamirat_deborah_phone_mockup_promo",
+        "public_samples_demo_album_invit_graduation_preview_ui"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\digital-metrya-couple.jpg"
+    },
+    {
+      "id": "aastu_ecsf_album_invitation_system",
+      "label": "AASTU ECSF Yigebahal Album Launch Invitation Flow",
+      "nodes": [
+        "public_samples_demo_album_invit_aastu_album_envelope_cover",
+        "public_samples_demo_album_invit_wax_seal_open_cta",
+        "public_samples_demo_yigebahal_album_jpg_card_generator_ui",
+        "public_samples_demo_yigebahal_album_jpg_event_details_card"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.jpg"
+    },
+    {
+      "id": "tamirat_deborah_wedding_showcase",
+      "label": "Tamirat and Deborah Wedding Invitation & Promo Mockup",
+      "nodes": [
+        "public_samples_demo_tamirat_deborah_jpg_wedding_hero_ui",
+        "public_samples_demo_tamirat_deborah_png_wedding_hero_ui",
+        "public_samples_tamirat_deborah_phone_mockup_promo"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\tamirat-deborah-phone.jpg"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-album-invit.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-tamirat-deborah.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-tamirat-deborah.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\demo-yigebahal-album.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\digital-metrya-couple.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\public\\samples\\tamirat-deborah-phone.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-album-invit.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-album-invit.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-tamirat-deborah.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-tamirat-deborah.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-yigebahal-album.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\demo-yigebahal-album.png": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\digital-metrya-couple.jpg": 1,
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\samples\\tamirat-deborah-phone.jpg": 1
+  }
+}

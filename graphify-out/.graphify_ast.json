@@ -1,0 +1,777 @@
+{
+  "nodes": [
+    {
+      "id": "api_enquiry",
+      "label": "enquiry.js",
+      "file_type": "code",
+      "source_file": "api/enquiry.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "build",
+      "label": "build.js",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_fs",
+      "label": "fs",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_path",
+      "label": "path",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L2",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_publicdir",
+      "label": "publicDir",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_copydirtopublic",
+      "label": "copyDirToPublic()",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L9",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "build_rootindexhtml",
+      "label": "rootIndexHtml",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_weddingpreviewhtml",
+      "label": "weddingPreviewHtml",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L31",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_publicweddingdir",
+      "label": "publicWeddingDir",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L32",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_wpassetsdir",
+      "label": "wpAssetsDir",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_brandsources",
+      "label": "brandSources",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L47",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_publicbranddir",
+      "label": "publicBrandDir",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L51",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_samplessources",
+      "label": "samplesSources",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L66",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_publicsamplesdir",
+      "label": "publicSamplesDir",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L70",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_fontdir",
+      "label": "fontDir",
+      "file_type": "code",
+      "source_file": "build.js",
+      "source_location": "L85",
+      "_origin": "ast"
+    },
+    {
+      "id": "package",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_description",
+      "label": "description",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_scripts_build",
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_scripts_dev",
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_scripts_start",
+      "label": "start",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_keywords",
+      "label": "keywords",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_author",
+      "label": "author",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_license",
+      "label": "license",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_dependencies",
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "server",
+      "label": "server.js",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "server_http",
+      "label": "http",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "server_fs",
+      "label": "fs",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "server_path",
+      "label": "path",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "server_mime",
+      "label": "MIME",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "server_server",
+      "label": "server",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L29",
+      "_origin": "ast"
+    },
+    {
+      "id": "vercel",
+      "label": "vercel.json",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "vercel_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L2",
+      "_origin": "ast"
+    },
+    {
+      "id": "vercel_framework",
+      "label": "framework",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "vercel_buildcommand",
+      "label": "buildCommand",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "vercel_outputdirectory",
+      "label": "outputDirectory",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "vercel_cleanurls",
+      "label": "cleanUrls",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "vercel_trailingslash",
+      "label": "trailingSlash",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "vercel_rewrites",
+      "label": "rewrites",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L8",
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "build",
+      "target": "ref_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_fs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "ref_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_path",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_publicdir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_copydirtopublic",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_rootindexhtml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_weddingpreviewhtml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_publicweddingdir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_wpassetsdir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_brandsources",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_publicbranddir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_samplessources",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L66",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_publicsamplesdir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L70",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build",
+      "target": "build_fontdir",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "build_copydirtopublic",
+      "target": "build_copydirtopublic",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "build.js",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package",
+      "target": "package_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package",
+      "target": "package_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package",
+      "target": "package_description",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package",
+      "target": "package_scripts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_build",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_dev",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_start",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package",
+      "target": "package_keywords",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package",
+      "target": "package_author",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package",
+      "target": "package_license",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "package",
+      "target": "package_dependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "server",
+      "target": "ref_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "server",
+      "target": "server_http",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "server",
+      "target": "ref_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "server",
+      "target": "server_fs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "server",
+      "target": "ref_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "server",
+      "target": "server_path",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "server",
+      "target": "server_mime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "server",
+      "target": "server_server",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vercel.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_framework",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vercel.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_buildcommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vercel.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_outputdirectory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vercel.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_cleanurls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vercel.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_trailingslash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vercel.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "vercel",
+      "target": "vercel_rewrites",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vercel.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "failed_sources": [],
+  "skipped_sources": [
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\src\\content\\data.json",
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\src\\styles\\tokens.css"
+  ],
+  "extracted_sources": [
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\api\\enquiry.js",
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\build.js",
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\package.json",
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\server.js",
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\src\\content\\data.json",
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\src\\styles\\tokens.css",
+    "C:\\Users\\Moss\\Downloads\\digital-metrya-docs\\vercel.json"
+  ]
+}
